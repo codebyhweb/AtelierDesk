@@ -1,0 +1,33 @@
+# HWeb Framework - Secure Gateway
+
+Options -Indexes
+RewriteEngine On
+
+# Uploaded studio and customer files are delivered through authenticated routes.
+RewriteRule ^(?:public/)?uploads(?:/|$) - [F,L,NC]
+
+# 1. Deny access to sensitive files
+<FilesMatch "^\.|\.env|composer\.(json|lock|phar)|README\.md|config\.php|migrations\.php$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# 2. Deny direct access to framework code and storage
+RewriteRule ^(core|migrations|routes|vendor|tmp|storage)(/.*)?$ - [F,L]
+RewriteRule ^app/.*\.php$ - [F,L]
+
+# 3. Redirect /admin to /manage/login
+RewriteRule ^admin(/login)?/?$ /manage/login [R=302,L]
+RewriteRule ^admin/(.*)$ /manage/$1 [R=302,L]
+
+# 4. Handle /app portal routes directly to index.php (prevents directory conflict)
+RewriteRule ^app(/.*)?$ index.php [QSA,L]
+
+# 5. Allow direct access to existing files (assets, favicon, hweb.php, etc.)
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+
+# 6. Route all other requests to index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]

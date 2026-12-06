@@ -1,0 +1,23 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /survey/
+
+    # Do not rewrite existing files or directories
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # Manage directory root rewrite to index.php
+    RewriteRule ^manage/?$ manage/index.php [L,QSA]
+
+    # Manage subpages rewrite without .php extension
+    RewriteCond %{DOCUMENT_ROOT}/survey/manage/$1.php -f
+    RewriteRule ^manage/([^/]+)/?$ manage/$1.php [L,QSA]
+
+    # Survey root pages rewrite without .php extension
+    RewriteCond %{DOCUMENT_ROOT}/survey/$1.php -f
+    RewriteRule ^([^/]+)/?$ $1.php [L,QSA]
+
+    # Survey root index
+    RewriteRule ^$ index.php [L,QSA]
+</IfModule>

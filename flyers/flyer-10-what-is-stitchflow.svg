@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs>
+
+        <linearGradient id="stitchflowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0E7A66"/>
+            <stop offset="100%" stop-color="#0A5647"/>
+        </linearGradient>
+        
+</defs>
+<rect x="0.0" y="0.0" width="1080.0" height="1350.0" fill="#FCFAF6"/>
+<line x1="84.0" y1="70.0" x2="996.0" y2="70.0" stroke="#E4E0D8" stroke-width="1.0"/>
+<rect x="84.0" y="100.0" width="229.0" height="44.0" fill="#FFFFFF" rx="22.0" ry="22.0" stroke="#E4E0D8" stroke-width="1.0"/>
+<circle cx="106.0" cy="122.0" r="6.0" fill="#0E7A66"/>
+<text x="122.0" y="125.9" font-family="'Space Grotesk', sans-serif" font-size="17.0px" font-weight="700" fill="#0E7A66" xml:space="preserve">PLATFORM OVERVIEW</text>
+<text x="84.0" y="250.7" font-family="'Space Grotesk', sans-serif" font-size="74.0px" font-weight="700" fill="#14121A" xml:space="preserve">So, what is</text>
+<text x="524.0" y="264.4" font-family="'Instrument Serif', serif" font-size="98.0px" font-weight="700" fill="#0E7A66" xml:space="preserve" font-style="italic">StitchFlow?</text>
+<rect x="84.0" y="290.0" width="90.0" height="6.0" fill="#C0714A" rx="3.0" ry="3.0"/>
+<rect x="84.0" y="320.0" width="912.0" height="140.0" fill="#FFFFFF" rx="20.0" ry="20.0" stroke="#E4E0D8" stroke-width="2.0"/>
+<text x="120.0" y="373.0" font-family="'Space Grotesk', sans-serif" font-size="28.0px" font-weight="700" fill="#14121A" xml:space="preserve">StitchFlow is a fashion business management platform built</text>
+<text x="120.0" y="409.0" font-family="'Space Grotesk', sans-serif" font-size="28.0px" font-weight="700" fill="#14121A" xml:space="preserve">to help you organize the important parts of running your</text>
+<text x="120.0" y="445.0" font-family="'Space Grotesk', sans-serif" font-size="28.0px" font-weight="700" fill="#14121A" xml:space="preserve">fashion business.</text>
+<rect x="84.0" y="480.0" width="912.0" height="116.0" fill="#FFFFFF" rx="18.0" ry="18.0" stroke="#E4E0D8" stroke-width="2.0"/>
+<rect x="108.0" y="504.0" width="52.0" height="52.0" fill="#0E7A66" rx="12.0" ry="12.0"/>
+<text x="120.0" y="532.4" font-family="'Space Grotesk', sans-serif" font-size="20.0px" font-weight="700" fill="#FFFFFF" xml:space="preserve">01</text>
+<text x="180.0" y="522.0" font-family="'Space Grotesk', sans-serif" font-size="22.0px" font-weight="700" fill="#14121A" xml:space="preserve">MANAGE CUSTOMERS</text>
+<text x="180.0" y="554.8" font-family="'Space Grotesk', sans-serif" font-size="18.0px" font-weight="500" fill="#5A5564" xml:space="preserve">Complete measurement profiles, body notes, and client order histories in one tap.</text>
+<rect x="84.0" y="616.0" width="912.0" height="116.0" fill="#FFFFFF" rx="18.0" ry="18.0" stroke="#E4E0D8" stroke-width="2.0"/>
+<rect x="108.0" y="640.0" width="52.0" height="52.0" fill="#0E7A66" rx="12.0" ry="12.0"/>
+<text x="120.0" y="668.4" font-family="'Space Grotesk', sans-serif" font-size="20.0px" font-weight="700" fill="#FFFFFF" xml:space="preserve">02</text>
+<text x="180.0" y="658.0" font-family="'Space Grotesk', sans-serif" font-size="22.0px" font-weight="700" fill="#14121A" xml:space="preserve">TRACK PRODUCTION ORDERS</text>
+<text x="180.0" y="690.8" font-family="'Space Grotesk', sans-serif" font-size="18.0px" font-weight="500" fill="#5A5564" xml:space="preserve">Real-time production stages, assigned tailors, due dates, and fitting milestones.</text>
+<rect x="84.0" y="752.0" width="912.0" height="116.0" fill="#FFFFFF" rx="18.0" ry="18.0" stroke="#E4E0D8" stroke-width="2.0"/>
+<rect x="108.0" y="776.0" width="52.0" height="52.0" fill="#0E7A66" rx="12.0" ry="12.0"/>
+<text x="120.0" y="804.4" font-family="'Space Grotesk', sans-serif" font-size="20.0px" font-weight="700" fill="#FFFFFF" xml:space="preserve">03</text>
+<text x="180.0" y="794.0" font-family="'Space Grotesk', sans-serif" font-size="22.0px" font-weight="700" fill="#14121A" xml:space="preserve">SIMPLIFY PAYMENTS</text>
+<text x="180.0" y="826.8" font-family="'Space Grotesk', sans-serif" font-size="18.0px" font-weight="500" fill="#5A5564" xml:space="preserve">Deposits, receipts, outstanding balances, and deliveries without the headache.</text>
+<line x1="84.0" y1="1214.0" x2="996.0" y2="1214.0" stroke="#E4E0D8" stroke-width="1.0"/>
+<text x="84.0" y="1270.0" font-family="'Space Grotesk', sans-serif" font-size="22.0px" font-weight="700" fill="#14121A" xml:space="preserve">One platform. A more organized business.</text>
+<rect x="779.0" y="1242.0" width="217.0" height="48.0" fill="#E6F4EE" rx="24.0" ry="24.0" stroke="#C3E2D6" stroke-width="1.0"/>
+<text x="799.0" y="1272.0" font-family="'Space Grotesk', sans-serif" font-size="22.0px" font-weight="700" fill="#0E7A66" xml:space="preserve">@stitchflowapp</text>
+</svg>

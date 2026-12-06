@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs>
+
+        <linearGradient id="stitchflowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0E7A66"/>
+            <stop offset="100%" stop-color="#0A5647"/>
+        </linearGradient>
+        
+</defs>
+<rect x="0.0" y="0.0" width="1080.0" height="1350.0" fill="#0A5647"/>
+<line x1="84.0" y1="70.0" x2="996.0" y2="70.0" stroke="#34303E" stroke-width="1.0"/>
+<rect x="84.0" y="100.0" width="224.0" height="44.0" fill="#201D28" rx="22.0" ry="22.0" stroke="#34303E" stroke-width="1.0"/>
+<circle cx="106.0" cy="122.0" r="6.0" fill="#4FC3A1"/>
+<text x="122.0" y="125.9" font-family="'Space Grotesk', sans-serif" font-size="17.0px" font-weight="700" fill="#4FC3A1" xml:space="preserve">GET STARTED TODAY</text>
+<text x="84.0" y="252.5" font-family="'Space Grotesk', sans-serif" font-size="64.0px" font-weight="700" fill="#FFFFFF" xml:space="preserve">Your fashion business.</text>
+<text x="84.0" y="328.5" font-family="'Space Grotesk', sans-serif" font-size="64.0px" font-weight="700" fill="#FFFFFF" xml:space="preserve">Your</text>
+<text x="244.0" y="340.2" font-family="'Instrument Serif', serif" font-size="88.0px" font-weight="700" fill="#4FC3A1" xml:space="preserve" font-style="italic">next chapter.</text>
+<rect x="84.0" y="372.0" width="110.0" height="6.0" fill="#C0714A" rx="3.0" ry="3.0"/>
+<rect x="84.0" y="404.0" width="912.0" height="630.0" fill="#FFFFFF" rx="24.0" ry="24.0" stroke="#E4E0D8" stroke-width="2.0"/>
+<text x="128.0" y="457.9" font-family="'Space Grotesk', sans-serif" font-size="17.0px" font-weight="700" fill="#C0714A" xml:space="preserve">THE PLATFORM FOR FASHION STUDIOS</text>
+<text x="128.0" y="511.5" font-family="'Space Grotesk', sans-serif" font-size="36.0px" font-weight="700" fill="#14121A" xml:space="preserve">BRING MORE ORGANIZATION TO YOUR WORK.</text>
+<text x="128.0" y="566.9" font-family="'Space Grotesk', sans-serif" font-size="23.0px" font-weight="700" fill="#14121A" xml:space="preserve">Stop letting scattered messages, paper notes, and unconfirmed</text>
+<text x="128.0" y="597.9" font-family="'Space Grotesk', sans-serif" font-size="23.0px" font-weight="700" fill="#14121A" xml:space="preserve">payments slow down your fashion journey. StitchFlow gives your talent</text>
+<text x="128.0" y="628.9" font-family="'Space Grotesk', sans-serif" font-size="23.0px" font-weight="700" fill="#14121A" xml:space="preserve">the structure it deserves.</text>
+<circle cx="142.0" cy="676.0" r="14.0" fill="#0E7A66"/>
+<polyline points="135.7,676.0 140.6,681.6 149.0,671.1" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="172.0" y="682.0" font-family="'Space Grotesk', sans-serif" font-size="22.0px" font-weight="700" fill="#14121A" xml:space="preserve">Store customer measurements &amp; body profiles digitally</text>
+<circle cx="142.0" cy="732.0" r="14.0" fill="#0E7A66"/>
+<polyline points="135.7,732.0 140.6,737.6 149.0,727.1" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="172.0" y="738.0" font-family="'Space Grotesk', sans-serif" font-size="22.0px" font-weight="700" fill="#14121A" xml:space="preserve">Track garment progress from pattern drafting to fitting</text>
+<circle cx="142.0" cy="788.0" r="14.0" fill="#0E7A66"/>
+<polyline points="135.7,788.0 140.6,793.6 149.0,783.1" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="172.0" y="794.0" font-family="'Space Grotesk', sans-serif" font-size="22.0px" font-weight="700" fill="#14121A" xml:space="preserve">Clear deposit receipts, balance tracking &amp; delivery alerts</text>
+<rect x="128.0" y="924.0" width="824.0" height="76.0" fill="#0E7A66" rx="20.0" ry="20.0"/>
+<text x="192.0" y="968.5" font-family="'Space Grotesk', sans-serif" font-size="25.0px" font-weight="700" fill="#FFFFFF" xml:space="preserve">GET STARTED TODAY  ·  @stitchflowapp</text>
+<line x1="84.0" y1="1214.0" x2="996.0" y2="1214.0" stroke="#34303E" stroke-width="1.0"/>
+<text x="84.0" y="1270.0" font-family="'Space Grotesk', sans-serif" font-size="22.0px" font-weight="700" fill="#FFFFFF" xml:space="preserve">Link in bio · @stitchflowapp</text>
+<rect x="779.0" y="1242.0" width="217.0" height="48.0" fill="#201D28" rx="24.0" ry="24.0" stroke="#34303E" stroke-width="1.0"/>
+<text x="799.0" y="1272.0" font-family="'Space Grotesk', sans-serif" font-size="22.0px" font-weight="700" fill="#4FC3A1" xml:space="preserve">@stitchflowapp</text>
+</svg>

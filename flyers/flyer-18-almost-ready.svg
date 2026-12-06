@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs>
+
+        <linearGradient id="stitchflowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0E7A66"/>
+            <stop offset="100%" stop-color="#0A5647"/>
+        </linearGradient>
+        
+</defs>
+<rect x="0.0" y="0.0" width="1080.0" height="1350.0" fill="#FCFAF6"/>
+<line x1="84.0" y1="70.0" x2="996.0" y2="70.0" stroke="#E4E0D8" stroke-width="1.0"/>
+<rect x="84.0" y="100.0" width="142.0" height="44.0" fill="#FFFFFF" rx="22.0" ry="22.0" stroke="#E4E0D8" stroke-width="1.0"/>
+<circle cx="106.0" cy="122.0" r="6.0" fill="#0E7A66"/>
+<text x="122.0" y="125.9" font-family="'Space Grotesk', sans-serif" font-size="17.0px" font-weight="700" fill="#0E7A66" xml:space="preserve">GET READY</text>
+<text x="84.0" y="275.6" font-family="'Space Grotesk', sans-serif" font-size="80.0px" font-weight="700" fill="#14121A" xml:space="preserve">We&#x27;re almost</text>
+<text x="624.0" y="288.9" font-family="'Instrument Serif', serif" font-size="106.0px" font-weight="700" fill="#0E7A66" xml:space="preserve" font-style="italic">ready.</text>
+<rect x="84.0" y="320.0" width="90.0" height="6.0" fill="#C0714A" rx="3.0" ry="3.0"/>
+<rect x="84.0" y="370.0" width="912.0" height="580.0" fill="#FFFFFF" rx="24.0" ry="24.0" stroke="#E4E0D8" stroke-width="2.0"/>
+<text x="128.0" y="428.8" font-family="'Space Grotesk', sans-serif" font-size="18.0px" font-weight="700" fill="#C0714A" xml:space="preserve">THE WAIT IS NEARLY OVER</text>
+<text x="128.0" y="485.5" font-family="'Space Grotesk', sans-serif" font-size="36.0px" font-weight="700" fill="#14121A" xml:space="preserve">A new way to manage your fashion</text>
+<text x="128.0" y="533.5" font-family="'Space Grotesk', sans-serif" font-size="36.0px" font-weight="700" fill="#0E7A66" xml:space="preserve">business is almost here.</text>
+<rect x="128.0" y="590.0" width="824.0" height="280.0" fill="#E6F4EE" rx="20.0" ry="20.0" stroke="#C3E2D6" stroke-width="1.0"/>
+<text x="158.0" y="651.3" font-family="'Space Grotesk', sans-serif" font-size="26.0px" font-weight="700" fill="#14121A" xml:space="preserve">Get your studio ready for a smoother workflow.</text>
+<text x="158.0" y="694.0" font-family="'Space Grotesk', sans-serif" font-size="22.0px" font-weight="700" fill="#5A5564" xml:space="preserve">No more missing orders. No more lost measurements.</text>
+<text x="158.0" y="744.0" font-family="'Space Grotesk', sans-serif" font-size="22.0px" font-weight="700" fill="#0E7A66" xml:space="preserve">Turn on post notifications so you don&#x27;t miss the reveal.</text>
+<line x1="84.0" y1="1214.0" x2="996.0" y2="1214.0" stroke="#E4E0D8" stroke-width="1.0"/>
+<text x="84.0" y="1270.0" font-family="'Space Grotesk', sans-serif" font-size="22.0px" font-weight="700" fill="#14121A" xml:space="preserve">Stay connected.</text>
+<rect x="779.0" y="1242.0" width="217.0" height="48.0" fill="#E6F4EE" rx="24.0" ry="24.0" stroke="#C3E2D6" stroke-width="1.0"/>
+<text x="799.0" y="1272.0" font-family="'Space Grotesk', sans-serif" font-size="22.0px" font-weight="700" fill="#0E7A66" xml:space="preserve">@stitchflowapp</text>
+</svg>
