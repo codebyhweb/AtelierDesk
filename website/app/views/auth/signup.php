@@ -8,12 +8,12 @@
       <div class="w-[34px] h-[34px] rounded-[10px] bg-gradient-to-br from-iris to-iris-dark flex items-center justify-center">
         <svg viewBox="0 0 48 48" width="20" height="20" fill="none"><line x1="11" y1="37" x2="37" y2="11" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="2 6"></line><circle cx="37" cy="11" r="3.6" fill="#fff"></circle><circle cx="11" cy="37" r="2.8" fill="#fff"></circle></svg>
       </div>
-      <span class="font-grotesk font-semibold text-lg">StitchFlow</span>
+      <span class="font-grotesk font-semibold text-lg">AtelierDesk</span>
     </a>
     
     <div class="relative z-10">
       <div class="font-serif text-[clamp(30px,3.6vw,48px)] leading-tight">Modernize your fashion business today.</div>
-      <p class="text-white/60 mt-[18px] max-w-[400px]">Join over 1,000 Nigerian designers who use StitchFlow to track orders, manage measurements, and collect payments.</p>
+      <p class="text-white/60 mt-[18px] max-w-[400px]">Join over 1,000 Nigerian designers who use AtelierDesk to track orders, manage measurements, and collect payments.</p>
       
       <div class="flex items-center gap-4 mt-8">
         <div class="flex -space-x-2">
@@ -25,7 +25,7 @@
       </div>
     </div>
     
-    <div class="font-grotesk text-[13px] text-white/40 relative z-10">© <?= date('Y') ?> StitchFlow Inc.</div>
+    <div class="font-grotesk text-[13px] text-white/40 relative z-10">© <?= date('Y') ?> AtelierDesk Inc.</div>
   </div>
 
   <!-- Right Side (Light) -->

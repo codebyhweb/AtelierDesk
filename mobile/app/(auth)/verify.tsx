@@ -24,7 +24,7 @@ export default function VerifyScreen() {
     setLoading(true);
     try {
       const session = await verifyEmail(accountEmail, codeValue.trim());
-      toast.success('Account verified', 'Welcome to StitchFlow!');
+      toast.success('Account verified', 'Welcome to AtelierDesk!');
       router.replace(nextRouteAfterAuth(session));
     } catch (e) {
       toast.error(

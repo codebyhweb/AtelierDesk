@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= htmlspecialchars($title ?? 'Track Order - StitchFlow') ?></title>
+    <title><?= htmlspecialchars($title ?? 'Track Order - AtelierDesk') ?></title>
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -21,7 +21,7 @@
 <body class="min-h-full flex flex-col items-center justify-center p-6 font-sans antialiased bg-paper/50 relative">
     <div class="w-full max-w-md bg-white border border-paper-dark rounded-3xl p-8 shadow-sm text-center">
         <a href="/" class="inline-block mb-6">
-            <span class="font-serif text-2xl text-ink font-bold">StitchFlow</span>
+            <span class="font-serif text-2xl text-ink font-bold">AtelierDesk</span>
         </a>
         
         <h1 class="text-3xl font-serif text-ink mb-2">Track Your Order</h1>

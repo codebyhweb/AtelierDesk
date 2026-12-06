@@ -11,31 +11,31 @@ $structuredData = $pageMetadata['structuredData'];
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title><?= htmlspecialchars($title ?? env('APP_NAME', 'StitchFlow'), ENT_QUOTES, 'UTF-8') ?></title>
-    <meta name="description" content="<?= htmlspecialchars($description ?? 'StitchFlow helps fashion studios manage customers, orders and payments.', ENT_QUOTES, 'UTF-8') ?>">
+    <title><?= htmlspecialchars($title ?? env('APP_NAME', 'AtelierDesk'), ENT_QUOTES, 'UTF-8') ?></title>
+    <meta name="description" content="<?= htmlspecialchars($description ?? 'AtelierDesk helps fashion studios manage customers, orders and payments.', ENT_QUOTES, 'UTF-8') ?>">
     <meta name="robots" content="<?= !empty($indexable) ? 'index,follow' : 'noindex,nofollow,noarchive,nosnippet' ?>">
     <?php if (!empty($canonical)): ?>
     <link rel="canonical" href="<?= htmlspecialchars($canonical, ENT_QUOTES, 'UTF-8') ?>">
     <?php endif; ?>
     <?php if (!empty($indexable)): ?>
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="StitchFlow">
-    <meta property="og:title" content="<?= htmlspecialchars($title ?? 'StitchFlow', ENT_QUOTES, 'UTF-8') ?>">
-    <meta property="og:description" content="<?= htmlspecialchars($description ?? 'StitchFlow helps fashion studios manage customers, orders and payments.', ENT_QUOTES, 'UTF-8') ?>">
-    <meta property="og:image" content="<?= htmlspecialchars(\app\services\PublicSeo::url('/assets/stitchflow-social.png'), ENT_QUOTES, 'UTF-8') ?>">
-    <meta property="og:image:secure_url" content="<?= htmlspecialchars(\app\services\PublicSeo::url('/assets/stitchflow-social.png'), ENT_QUOTES, 'UTF-8') ?>">
+    <meta property="og:site_name" content="AtelierDesk">
+    <meta property="og:title" content="<?= htmlspecialchars($title ?? 'AtelierDesk', ENT_QUOTES, 'UTF-8') ?>">
+    <meta property="og:description" content="<?= htmlspecialchars($description ?? 'AtelierDesk helps fashion studios manage customers, orders and payments.', ENT_QUOTES, 'UTF-8') ?>">
+    <meta property="og:image" content="<?= htmlspecialchars(\app\services\PublicSeo::url('/assets/atelierdesk-social.png'), ENT_QUOTES, 'UTF-8') ?>">
+    <meta property="og:image:secure_url" content="<?= htmlspecialchars(\app\services\PublicSeo::url('/assets/atelierdesk-social.png'), ENT_QUOTES, 'UTF-8') ?>">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="StitchFlow tools for managing fashion studio clients, measurements, orders and payments">
+    <meta property="og:image:alt" content="AtelierDesk tools for managing fashion studio clients, measurements, orders and payments">
     <?php if (!empty($canonical)): ?>
     <meta property="og:url" content="<?= htmlspecialchars($canonical, ENT_QUOTES, 'UTF-8') ?>">
     <?php endif; ?>
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="<?= htmlspecialchars($title ?? 'StitchFlow', ENT_QUOTES, 'UTF-8') ?>">
-    <meta name="twitter:description" content="<?= htmlspecialchars($description ?? 'StitchFlow helps fashion studios manage customers, orders and payments.', ENT_QUOTES, 'UTF-8') ?>">
-    <meta name="twitter:image" content="<?= htmlspecialchars(\app\services\PublicSeo::url('/assets/stitchflow-social.png'), ENT_QUOTES, 'UTF-8') ?>">
-    <meta name="twitter:image:alt" content="StitchFlow tools for managing fashion studio clients, measurements, orders and payments">
+    <meta name="twitter:title" content="<?= htmlspecialchars($title ?? 'AtelierDesk', ENT_QUOTES, 'UTF-8') ?>">
+    <meta name="twitter:description" content="<?= htmlspecialchars($description ?? 'AtelierDesk helps fashion studios manage customers, orders and payments.', ENT_QUOTES, 'UTF-8') ?>">
+    <meta name="twitter:image" content="<?= htmlspecialchars(\app\services\PublicSeo::url('/assets/atelierdesk-social.png'), ENT_QUOTES, 'UTF-8') ?>">
+    <meta name="twitter:image:alt" content="AtelierDesk tools for managing fashion studio clients, measurements, orders and payments">
     <?php endif; ?>
     <?php if (!empty($structuredData)): ?>
     <script type="application/ld+json"><?= json_encode($structuredData, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) ?></script>
@@ -117,7 +117,7 @@ $structuredData = $pageMetadata['structuredData'];
         <div class="w-[34px] h-[34px] rounded-[10px] bg-gradient-to-br from-iris to-iris-dark flex items-center justify-center">
           <svg viewBox="0 0 48 48" width="20" height="20" fill="none"><line x1="11" y1="37" x2="37" y2="11" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="2 6"></line><circle cx="37" cy="11" r="3.6" fill="#fff"></circle><circle cx="11" cy="37" r="2.8" fill="#fff"></circle></svg>
         </div>
-        <span class="font-grotesk font-semibold text-lg text-ink">StitchFlow</span>
+        <span class="font-grotesk font-semibold text-lg text-ink">AtelierDesk</span>
       </a>
       
       <!-- Desktop Menu -->
@@ -171,7 +171,7 @@ $structuredData = $pageMetadata['structuredData'];
               <div class="w-[34px] h-[34px] rounded-[10px] bg-gradient-to-br from-iris to-iris-dark flex items-center justify-center">
                 <svg viewBox="0 0 48 48" width="20" height="20" fill="none"><line x1="11" y1="37" x2="37" y2="11" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="2 6"></line><circle cx="37" cy="11" r="3.6" fill="#fff"></circle><circle cx="11" cy="37" r="2.8" fill="#fff"></circle></svg>
               </div>
-              <span class="font-grotesk font-semibold text-xl text-ink">StitchFlow</span>
+              <span class="font-grotesk font-semibold text-xl text-ink">AtelierDesk</span>
             </a>
             <p class="text-slate font-grotesk text-[15px] leading-relaxed max-w-[320px] mb-8">
               The all-in-one operating system for Nigerian fashion studios. Stop losing measurements, track every order, and get paid faster.
@@ -226,7 +226,7 @@ $structuredData = $pageMetadata['structuredData'];
         <!-- Bottom Bar -->
         <div class="flex flex-col md:flex-row items-center justify-between pt-8 border-t border-paper-dark font-grotesk text-[13px] text-slate gap-4">
           <div class="flex items-center gap-6">
-            <span>© <?= date('Y') ?> StitchFlow Inc. All rights reserved.</span>
+            <span>© <?= date('Y') ?> AtelierDesk Inc. All rights reserved.</span>
             <span class="flex items-center gap-2"><span class="relative flex h-2.5 w-2.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#4FC3A1] opacity-75"></span><span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#4FC3A1]"></span></span> All systems operational</span>
           </div>
           <div class="flex gap-6">

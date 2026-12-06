@@ -7,7 +7,7 @@ $sub = $subscription ?? null;
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Receipt <?= htmlspecialchars($inv['uuid'] ?? '') ?> - StitchFlow</title>
+    <title>Receipt <?= htmlspecialchars($inv['uuid'] ?? '') ?> - AtelierDesk</title>
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
@@ -28,7 +28,7 @@ $sub = $subscription ?? null;
     <div class="bg-white border border-slate-200 rounded-2xl shadow-sm max-w-md w-full p-8 print-border">
         
         <div class="text-center mb-8 border-b border-slate-200 pb-8">
-            <h1 class="font-serif text-3xl font-bold text-slate-900 mb-1"><?= htmlspecialchars($studio['name'] ?? 'StitchFlow') ?></h1>
+            <h1 class="font-serif text-3xl font-bold text-slate-900 mb-1"><?= htmlspecialchars($studio['name'] ?? 'AtelierDesk') ?></h1>
             <p class="text-[13px] text-slate-500">Subscription Payment Receipt</p>
         </div>
 
@@ -65,7 +65,7 @@ $sub = $subscription ?? null;
         </div>
 
         <div class="text-center text-[12px] text-slate-500 mb-6">
-            <p>Thank you for subscribing to StitchFlow!</p>
+            <p>Thank you for subscribing to AtelierDesk!</p>
         </div>
 
         <div class="no-print space-y-3">

@@ -137,7 +137,7 @@ class StorefrontController extends AppBaseController
         );
 
         return $this->render('app/storefront/index', [
-            'title' => 'Storefront - StitchFlow',
+            'title' => 'Storefront - AtelierDesk',
             'studio' => $studio,
             'settings' => $settings,
             'productCount' => (int)$productCount,
@@ -184,7 +184,7 @@ class StorefrontController extends AppBaseController
         $products = $db->fetchAll($query, $params);
 
         return $this->render('app/storefront/products', [
-            'title' => 'Products & Catalog - Storefront - StitchFlow',
+            'title' => 'Products & Catalog - Storefront - AtelierDesk',
             'studio' => $studio,
             'settings' => $settings,
             'products' => $products,
@@ -402,7 +402,7 @@ class StorefrontController extends AppBaseController
         }
 
         return $this->render('app/storefront/orders', [
-            'title' => 'Store Orders - Storefront - StitchFlow',
+            'title' => 'Store Orders - Storefront - AtelierDesk',
             'studio' => $studio,
             'settings' => $settings,
             'orders' => $enrichedOrders,
@@ -439,7 +439,7 @@ class StorefrontController extends AppBaseController
     }
 
     /**
-     * Convert / Sync Storefront Order into StitchFlow Atelier Order
+     * Convert / Sync Storefront Order into AtelierDesk Atelier Order
      */
     public function syncOrder(Request $request, $uuid)
     {
@@ -460,7 +460,7 @@ class StorefrontController extends AppBaseController
             return;
         }
 
-        // 1. Find or create Customer in StitchFlow customers table
+        // 1. Find or create Customer in AtelierDesk customers table
         $customer = null;
         if (!empty($order['customer_email'])) {
             $customer = $db->table('customers')->where('studio_id', $studio['id'])->where('email', $order['customer_email'])->first();
@@ -489,7 +489,7 @@ class StorefrontController extends AppBaseController
             $customerId = $customer['id'];
         }
 
-        // 2. Create StitchFlow Atelier Order
+        // 2. Create AtelierDesk Atelier Order
         $items = $db->fetchAll("SELECT * FROM store_order_items WHERE order_id = ?", [$order['id']]);
         $itemNames = array_map(function($i) { return $i['product_name'] . ' (x' . $i['quantity'] . ')'; }, $items);
         $description = 'Storefront Order ' . $order['order_number'] . ': ' . implode(', ', $itemNames);
@@ -559,7 +559,7 @@ class StorefrontController extends AppBaseController
         $activeTheme = \app\services\StorefrontThemes::get($settings['template'] ?? 'atelier');
 
         return $this->render('app/storefront/settings', [
-            'title' => 'Storefront Settings & Templates - StitchFlow',
+            'title' => 'Storefront Settings & Templates - AtelierDesk',
             'studio' => $studio,
             'settings' => $settings,
             'payments' => $paymentMethods,

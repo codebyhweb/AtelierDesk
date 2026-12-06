@@ -5,7 +5,7 @@ $theme = \app\services\StorefrontThemes::get('maison_noir');
 $studioName = !empty($st['store_name']) ? $st['store_name'] : ($studio['name'] ?? $theme['store']);
 $city = !empty($st['city']) ? $st['city'] : (!empty($studio['city']) ? $studio['city'] : $theme['city']);
 $address = !empty($st['address']) ? $st['address'] : ($studio['address'] ?? ($city . ', Nigeria'));
-$email = !empty($st['contact_email']) ? $st['contact_email'] : ($studio['email'] ?? 'hello@' . $storeSlug . '.stitchflow.store');
+$email = !empty($st['contact_email']) ? $st['contact_email'] : ($studio['email'] ?? 'hello@' . $storeSlug . '.atelierdesk.store');
 $phone = !empty($st['contact_phone']) ? $st['contact_phone'] : ($studio['phone'] ?? '+234 800 000 0000');
 $whatsappNum = !empty($st['whatsapp_number']) ? preg_replace('/[^0-9]/', '', $st['whatsapp_number']) : preg_replace('/[^0-9]/', '', $phone);
 ?>

@@ -229,7 +229,7 @@ class AppBaseController extends Controller
 
         $inlineMimes = ['image/jpeg', 'image/png', 'image/webp', 'image/gif'];
         header('Content-Type: ' . $expectedMimeType);
-        header('Content-Disposition: ' . (in_array($expectedMimeType, $inlineMimes, true) ? 'inline' : 'attachment') . '; filename="stitchflow-upload.' . $extension . '"');
+        header('Content-Disposition: ' . (in_array($expectedMimeType, $inlineMimes, true) ? 'inline' : 'attachment') . '; filename="atelierdesk-upload.' . $extension . '"');
         header('Content-Length: ' . filesize($resolvedPath));
         readfile($resolvedPath);
         exit;

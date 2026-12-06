@@ -1,5 +1,5 @@
 <?php
-$title = $title ?? 'Store Orders - Storefront - StitchFlow';
+$title = $title ?? 'Store Orders - Storefront - AtelierDesk';
 $st = $settings ?? [];
 $ords = $orders ?? [];
 $status = $currentStatus ?? 'all';

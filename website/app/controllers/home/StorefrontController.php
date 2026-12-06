@@ -20,7 +20,7 @@ class StorefrontController extends Controller
         if (!$settings) {
             http_response_code(404);
             return $this->render('home/404', [
-                'title' => 'Store Not Found - StitchFlow'
+                'title' => 'Store Not Found - AtelierDesk'
             ]);
         }
 
@@ -195,7 +195,7 @@ class StorefrontController extends Controller
         $settings = $db->table('store_settings')->where('slug', $slug)->first();
         if (!$settings) {
             http_response_code(404);
-            return $this->render('home/404', ['title' => 'Store Not Found - StitchFlow']);
+            return $this->render('home/404', ['title' => 'Store Not Found - AtelierDesk']);
         }
         $studio = $db->table('studios')->find($settings['studio_id']);
 
@@ -266,7 +266,7 @@ class StorefrontController extends Controller
         $settings = $db->table('store_settings')->where('slug', $slug)->first();
         if (!$settings) {
             http_response_code(404);
-            return $this->render('home/404', ['title' => 'Store Not Found - StitchFlow']);
+            return $this->render('home/404', ['title' => 'Store Not Found - AtelierDesk']);
         }
         $studio = $db->table('studios')->find($settings['studio_id']);
         $categories = $db->fetchAll("SELECT * FROM store_categories WHERE studio_id = ? AND is_active = 1 ORDER BY sort_order ASC", [$settings['studio_id']]);
@@ -293,7 +293,7 @@ class StorefrontController extends Controller
         $settings = $db->table('store_settings')->where('slug', $slug)->first();
         if (!$settings) {
             http_response_code(404);
-            return $this->render('home/404', ['title' => 'Store Not Found - StitchFlow']);
+            return $this->render('home/404', ['title' => 'Store Not Found - AtelierDesk']);
         }
         $studio = $db->table('studios')->find($settings['studio_id']);
         $categories = $db->fetchAll("SELECT * FROM store_categories WHERE studio_id = ? AND is_active = 1 ORDER BY sort_order ASC", [$settings['studio_id']]);
@@ -985,7 +985,7 @@ class StorefrontController extends Controller
             ]);
         }
 
-        // 3. Log notification for the studio in StitchFlow
+        // 3. Log notification for the studio in AtelierDesk
         try {
             $notifUuid = sprintf('%04x%04x-%04x-%04x-%04x-%04x%04x%04x',
                 mt_rand(0, 0xffff), mt_rand(0, 0xffff), mt_rand(0, 0xffff),

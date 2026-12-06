@@ -30,7 +30,7 @@
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"></circle><path d="M5 20c0-3.3 3.1-6 7-6s7 2.7 7 6" stroke-linecap="round"></path></svg>
           </div>
           <h2 class="font-serif font-normal text-[clamp(28px,4vw,42px)] leading-tight mb-4">A digital black book for all your measurements.</h2>
-          <p class="text-lg text-slate leading-relaxed mb-6">No more frantic searches through stacked notebooks when a returning client wants a new outfit. StitchFlow stores male, female, and kids' measurements in standard, easy-to-read formats.</p>
+          <p class="text-lg text-slate leading-relaxed mb-6">No more frantic searches through stacked notebooks when a returning client wants a new outfit. AtelierDesk stores male, female, and kids' measurements in standard, easy-to-read formats.</p>
           <ul class="space-y-3 font-grotesk text-ink">
             <li class="flex items-center gap-3"><svg class="text-iris" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Unlimited customer profiles</li>
             <li class="flex items-center gap-3"><svg class="text-iris" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg> Custom measurement templates</li>
@@ -158,7 +158,7 @@
   <section class="max-w-[1200px] mx-auto px-[clamp(20px,5vw,48px)] py-[clamp(48px,8vw,100px)]">
     <div class="bg-ink text-paper rounded-[24px] p-[clamp(32px,5vw,64px)] text-center">
       <h2 class="font-serif font-normal text-[clamp(32px,4vw,48px)] mb-6 leading-tight">Ready to upgrade your studio?</h2>
-      <p class="text-paper/70 text-lg max-w-[600px] mx-auto mb-10">Join over 1,000 Nigerian fashion businesses who have stopped using paper notebooks and switched to StitchFlow.</p>
+      <p class="text-paper/70 text-lg max-w-[600px] mx-auto mb-10">Join over 1,000 Nigerian fashion businesses who have stopped using paper notebooks and switched to AtelierDesk.</p>
       <a href="/auth/signup" class="inline-block bg-iris text-white font-grotesk font-semibold text-[15px] py-4 px-8 rounded-xl hover:bg-iris-dark transition-colors shadow-xl">Start your 14-day free trial</a>
       <div class="text-sm text-paper/50 mt-4 font-grotesk">No credit card required. Cancel anytime.</div>
     </div>

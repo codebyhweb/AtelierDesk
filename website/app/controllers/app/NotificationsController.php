@@ -28,7 +28,7 @@ class NotificationsController extends AppBaseController
         }
 
         return $this->render('app/notifications', [
-            'title' => 'Notifications - StitchFlow App',
+            'title' => 'Notifications - AtelierDesk App',
             'studio' => $studio,
             'notifications' => $notifs,
             'unread' => $unread,

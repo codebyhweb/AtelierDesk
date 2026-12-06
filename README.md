@@ -1,4 +1,4 @@
-# StitchFlow
+# AtelierDesk
 
 > Design-to-tailoring workflow for fashion studios.
 
@@ -8,7 +8,7 @@
 
 ## Overview
 
-StitchFlow connects a fashion studio's design work to its measurements, orders and production. The
+AtelierDesk connects a fashion studio's design work to its measurements, orders and production. The
 web dashboard runs the studio; the mobile app lets tailors capture measurements and update order status
 on the shop floor.
 
@@ -28,7 +28,7 @@ on the shop floor.
 ## Project Structure
 
 ```
-StitchFlow/
+AtelierDesk/
 ├── `website/` — studio dashboard and API
 ├── `mobile/` — tailor mobile app
 ├── `flyers/` — brand assets
@@ -37,7 +37,7 @@ StitchFlow/
 ## Getting Started
 
 ```bash
-git clone https://github.com/codebyhweb/StitchFlow
+git clone https://github.com/codebyhweb/AtelierDesk
 ```
 
 ```

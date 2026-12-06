@@ -51,7 +51,7 @@ const TONE_META: Record<ToastTone, { icon: IconName; color: string }> = {
  *
  * ```tsx
  * const toast = useToast();
- * toast.success('Account created', 'Welcome to StitchFlow!');
+ * toast.success('Account created', 'Welcome to AtelierDesk!');
  * toast.error('Login failed', 'Check your email and password.');
  * toast.show({ message: 'Saved', tone: 'info', duration: 0 });
  * ```

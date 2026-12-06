@@ -4,7 +4,7 @@
     <div class="max-w-[800px] mx-auto mb-16">
       <span class="font-grotesk text-xs tracking-[0.18em] uppercase text-[#C0714A]">Stories</span>
       <h1 class="font-serif font-normal text-[clamp(40px,5vw,60px)] mt-4 leading-tight tracking-tight">Loved by 1,000+ studios.</h1>
-      <p class="mt-6 text-lg text-slate leading-relaxed">Don't just take our word for it. Hear how Nigerian fashion businesses are using StitchFlow to organize their operations, scale their output, and impress their clients.</p>
+      <p class="mt-6 text-lg text-slate leading-relaxed">Don't just take our word for it. Hear how Nigerian fashion businesses are using AtelierDesk to organize their operations, scale their output, and impress their clients.</p>
     </div>
   </section>
 
@@ -20,7 +20,7 @@
       <div class="md:w-1/2 p-[clamp(32px,5vw,64px)] bg-ink text-paper flex flex-col justify-center">
         <span class="font-grotesk text-xs tracking-[0.18em] uppercase text-[#C99A3F] mb-4">Featured Story</span>
         <h2 class="font-serif font-normal text-3xl md:text-4xl leading-tight mb-6">"We doubled our festive season output without hiring more tailors."</h2>
-        <p class="text-paper/70 leading-relaxed mb-8 font-grotesk">"Before StitchFlow, the 'Ember months' were pure chaos. We'd lose measurements, mix up fabrics, and tailors would sit idle waiting for instructions. By organizing our pipeline digitally, our efficiency skyrocketed."</p>
+        <p class="text-paper/70 leading-relaxed mb-8 font-grotesk">"Before AtelierDesk, the 'Ember months' were pure chaos. We'd lose measurements, mix up fabrics, and tailors would sit idle waiting for instructions. By organizing our pipeline digitally, our efficiency skyrocketed."</p>
         <div class="flex items-center gap-4 border-t border-paper/20 pt-6">
           <div class="w-12 h-12 rounded-full bg-[#E9E5DF]"></div>
           <div>
@@ -64,7 +64,7 @@
     <div class="grid md:grid-cols-3 gap-6">
       <div class="bg-white border border-paper-dark rounded-2xl p-8 break-inside-avoid shadow-sm hover:shadow-md transition-shadow">
         <div class="flex text-[#C0714A] mb-4 text-lg">★★★★★</div>
-        <p class="text-ink text-lg leading-relaxed mb-6">"My favorite feature is the digital receipts. Clients used to argue about their balances, but now I just send them the StitchFlow link on WhatsApp and it's settled."</p>
+        <p class="text-ink text-lg leading-relaxed mb-6">"My favorite feature is the digital receipts. Clients used to argue about their balances, but now I just send them the AtelierDesk link on WhatsApp and it's settled."</p>
         <div class="font-grotesk font-semibold text-ink">Babatunde O.</div>
         <div class="text-sm text-slate">Menswear Specialist</div>
       </div>
@@ -111,7 +111,7 @@
       
       <div class="absolute bottom-8 left-8 right-8 text-paper z-10">
         <div class="font-grotesk font-semibold uppercase tracking-widest text-sm mb-2 text-iris-light">Watch</div>
-        <h3 class="font-serif text-3xl md:text-4xl">How House of Tara scaled using StitchFlow</h3>
+        <h3 class="font-serif text-3xl md:text-4xl">How House of Tara scaled using AtelierDesk</h3>
       </div>
     </div>
   </section>
@@ -119,7 +119,7 @@
   <!-- Section 6: Submit Story -->
   <section class="bg-[#FBF0DA] py-[clamp(40px,6vw,80px)] border-y border-[#E9DCC0]">
     <div class="max-w-[800px] mx-auto px-[clamp(20px,5vw,48px)] text-center">
-      <h2 class="font-serif font-normal text-3xl md:text-4xl text-[#8A651B] mb-4">Are you a StitchFlow user?</h2>
+      <h2 class="font-serif font-normal text-3xl md:text-4xl text-[#8A651B] mb-4">Are you a AtelierDesk user?</h2>
       <p class="text-[#8A651B]/80 text-lg mb-6">We'd love to hear how the app has changed your studio. Share your story with us and get featured on our social media and newsletter.</p>
       <button class="bg-[#8A651B] text-[#FBF0DA] font-grotesk font-semibold text-[15px] py-3 px-6 rounded-xl hover:bg-[#684C14] transition-colors">Submit your story</button>
     </div>

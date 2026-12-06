@@ -27,7 +27,7 @@ class InventoryController extends AppBaseController
         }
 
         return $this->render('app/inventory', [
-            'title' => 'Inventory - StitchFlow',
+            'title' => 'Inventory - AtelierDesk',
             'studio' => $studio,
             'groupedInventory' => $grouped,
             'lowStockCount' => $lowStockCount
@@ -56,7 +56,7 @@ class InventoryController extends AppBaseController
         ];
 
         return $this->render('app/inventory_detail', [
-            'title' => $item['name'] . ' - StitchFlow',
+            'title' => $item['name'] . ' - AtelierDesk',
             'studio' => $studio,
             'item' => $item,
             'usage' => $usage

@@ -15,7 +15,7 @@ type LogoProps = {
 };
 
 /**
- * StitchFlow wordmark lockup: badge + "Stitch" + "Flow" (accent colour).
+ * AtelierDesk wordmark lockup: badge + "Stitch" + "Flow" (accent colour).
  */
 export function Logo({ size = 44, tone = 'dark', tagline = false, style }: LogoProps) {
   const onDark = tone === 'light';

@@ -17,7 +17,7 @@
       <span class="w-2.5 h-2.5 rounded-full bg-[#C0503F]"></span>
       <span class="w-2.5 h-2.5 rounded-full bg-[#C99A3F]"></span>
       <span class="w-2.5 h-2.5 rounded-full bg-[#3F8C74]"></span>
-      <span class="ml-2.5 font-grotesk text-[11px] text-paper/50">stitchflow.hwebtechnologies.com</span>
+      <span class="ml-2.5 font-grotesk text-[11px] text-paper/50">atelierdesk.hwebtechnologies.com</span>
     </div>
     <div class="p-5 bg-paper">
       <div class="font-grotesk font-semibold text-[15px] mb-3.5">Good morning, Amara ☀️</div>
@@ -67,7 +67,7 @@
       <div>
         <h2 class="font-serif font-normal text-[clamp(32px,4.5vw,52px)] leading-tight mb-6">Stop losing measurements in notebooks.</h2>
         <p class="text-lg text-slate leading-relaxed mb-6">Writing down measurements in 5 different books, relying on WhatsApp for order changes, and chasing clients for final payments. The old way of running a fashion business is stressful.</p>
-        <p class="text-lg text-slate leading-relaxed mb-8">StitchFlow digitizes everything. Instantly pull up any client's measurements, track where every dress is in the production line, and send professional digital invoices.</p>
+        <p class="text-lg text-slate leading-relaxed mb-8">AtelierDesk digitizes everything. Instantly pull up any client's measurements, track where every dress is in the production line, and send professional digital invoices.</p>
         <a href="/features" class="font-grotesk font-semibold text-iris hover:text-iris-dark inline-flex items-center gap-2 transition-colors">Explore all features →</a>
       </div>
       <div class="relative rounded-[24px] overflow-hidden shadow-xl bg-ink text-paper p-8">
@@ -184,7 +184,7 @@
 <!-- Section 6: Testimonial Highlight -->
 <section class="max-w-[1000px] mx-auto py-[clamp(60px,8vw,120px)] px-[clamp(20px,5vw,48px)] text-center">
   <div class="flex justify-center gap-1 text-terracotta mb-8 text-xl">★★★★★</div>
-  <h2 class="font-serif font-normal text-[clamp(28px,3.5vw,42px)] leading-snug mb-10 text-ink">"StitchFlow completely transformed how we handle festive seasons. We didn't miss a single Aso-ebi delivery this year because every deadline was clear as day."</h2>
+  <h2 class="font-serif font-normal text-[clamp(28px,3.5vw,42px)] leading-snug mb-10 text-ink">"AtelierDesk completely transformed how we handle festive seasons. We didn't miss a single Aso-ebi delivery this year because every deadline was clear as day."</h2>
   <div class="flex items-center justify-center gap-4">
     <div class="w-14 h-14 rounded-full bg-[#E9E5DF]"></div>
     <div class="text-left">
@@ -207,7 +207,7 @@
       </div>
       <div class="border-b border-paper-dark pb-8">
         <h3 class="font-grotesk font-semibold text-xl text-ink mb-3">Does it work offline?</h3>
-        <p class="text-slate leading-relaxed">StitchFlow is a cloud-based web app, so you need an internet connection. However, it's highly optimized to use very little data and loads incredibly fast even on 3G networks.</p>
+        <p class="text-slate leading-relaxed">AtelierDesk is a cloud-based web app, so you need an internet connection. However, it's highly optimized to use very little data and loads incredibly fast even on 3G networks.</p>
       </div>
       <div class="border-b border-paper-dark pb-8">
         <h3 class="font-grotesk font-semibold text-xl text-ink mb-3">Can I export my data?</h3>

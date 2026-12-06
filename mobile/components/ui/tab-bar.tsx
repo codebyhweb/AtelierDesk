@@ -17,7 +17,7 @@ const TABS: { name: string; label: string; icon: IoniconName }[] = [
 ];
 
 /**
- * Clean bottom tab bar from the StitchFlow prototype — custom rendered
+ * Clean bottom tab bar from the AtelierDesk prototype — custom rendered
  * instead of the React Navigation default. White bar with a hairline top
  * border, outline icons and Space Grotesk labels; the active tab is Iris.
  */

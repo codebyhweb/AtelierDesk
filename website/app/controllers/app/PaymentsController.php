@@ -70,7 +70,7 @@ class PaymentsController extends AppBaseController
         });
 
         return $this->render('app/payments/index', [
-            'title' => 'Payments - StitchFlow',
+            'title' => 'Payments - AtelierDesk',
             'collectedThisMonth' => $collectedThisMonth,
             'outstandingBalance' => $outstandingBalance,
             'depositsHeld' => $depositsHeld,
@@ -166,7 +166,7 @@ class PaymentsController extends AppBaseController
         $customer = $db->table('customers')->where('id', $order['customer_id'])->first();
 
         return $this->render('app/payment_receipt', [
-            'title' => 'Receipt - StitchFlow',
+            'title' => 'Receipt - AtelierDesk',
             'studio' => $studio,
             'order' => $order,
             'payment' => $payment,

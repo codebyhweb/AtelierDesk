@@ -87,7 +87,7 @@ def draw_logo(img: Image.Image, x: int, y: int, size: int = 58, text_color=INK) 
     
     img.paste(badge, (x, y), badge)
     draw = ImageDraw.Draw(img)
-    draw.text((x + size + 16, y + (size - 36) // 2), "StitchFlow", font=get_font("SpaceGrotesk-Bold.ttf", 34, weight=700), fill=text_color)
+    draw.text((x + size + 16, y + (size - 36) // 2), "AtelierDesk", font=get_font("SpaceGrotesk-Bold.ttf", 34, weight=700), fill=text_color)
 
 
 def render():
@@ -161,7 +161,7 @@ def render():
     
     # Right pill without arrow
     font_h = get_font("SpaceGrotesk-Bold.ttf", 22, weight=700)
-    h_text = "@stitchflowapp"
+    h_text = "@atelierdeskapp"
     bbox = font_h.getbbox(h_text)
     hw = (bbox[2] - bbox[0]) + 44
     hh = 50

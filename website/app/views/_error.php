@@ -1,6 +1,6 @@
 <?php
 /** @var $exception \Exception */
-$title = 'Error ' . $exception->getCode() . ' - StitchFlow';
+$title = 'Error ' . $exception->getCode() . ' - AtelierDesk';
 ?>
 
 <div class="min-h-[75vh] flex items-center justify-center py-20 px-[clamp(20px,5vw,48px)]">

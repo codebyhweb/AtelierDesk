@@ -48,7 +48,7 @@ class StaffController extends AppBaseController
         }
 
         return $this->render('app/staff', [
-            'title' => 'Staff - StitchFlow',
+            'title' => 'Staff - AtelierDesk',
             'layout' => 'app',
             'studio' => $studio,
             'owner' => $owner,

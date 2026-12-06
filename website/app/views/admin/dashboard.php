@@ -1,7 +1,7 @@
 <div class="max-w-6xl mx-auto">
     <div class="mb-8">
         <h1 class="font-serif text-3xl md:text-[38px] text-ink mb-2 leading-none">Platform Analytics</h1>
-        <p class="text-slate text-[15px] font-grotesk">Monitor StitchFlow's high-level health and growth metrics.</p>
+        <p class="text-slate text-[15px] font-grotesk">Monitor AtelierDesk's high-level health and growth metrics.</p>
     </div>
 
     <!-- KPIs -->

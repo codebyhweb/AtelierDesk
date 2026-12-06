@@ -2,7 +2,7 @@ import { api } from '@/lib/api';
 import type { Customer, Order, ScheduleItem, Transaction, OrderStatus } from '@/lib/types';
 
 /**
- * Typed client for the StitchFlow data API (`website/`).
+ * Typed client for the AtelierDesk data API (`website/`).
  * Fetch helpers return the unwrapped `data` envelope already.
  */
 

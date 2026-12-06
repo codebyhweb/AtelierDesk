@@ -8,7 +8,7 @@
       <div class="w-[34px] h-[34px] rounded-[10px] bg-gradient-to-br from-iris to-iris-dark flex items-center justify-center">
         <svg viewBox="0 0 48 48" width="20" height="20" fill="none"><line x1="11" y1="37" x2="37" y2="11" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="2 6"></line><circle cx="37" cy="11" r="3.6" fill="#fff"></circle><circle cx="11" cy="37" r="2.8" fill="#fff"></circle></svg>
       </div>
-      <span class="font-grotesk font-semibold text-lg">StitchFlow</span>
+      <span class="font-grotesk font-semibold text-lg">AtelierDesk</span>
     </a>
     
     <div class="relative z-10">
@@ -16,7 +16,7 @@
       <p class="text-white/60 mt-[18px] max-w-[400px]">Create a strong password that you haven't used on other websites.</p>
     </div>
     
-    <div class="font-grotesk text-[13px] text-white/40 relative z-10">© <?= date('Y') ?> StitchFlow Inc.</div>
+    <div class="font-grotesk text-[13px] text-white/40 relative z-10">© <?= date('Y') ?> AtelierDesk Inc.</div>
   </div>
 
   <!-- Right Side (Light) -->

@@ -1,5 +1,5 @@
 /**
- * StitchFlow design system — brand tokens from the brand book.
+ * AtelierDesk design system — brand tokens from the brand book.
  * Iris, Ink, Terracotta, Paper, Slate & Line, plus status colours.
  */
 

@@ -114,7 +114,7 @@
         if ($userObj) {
             $studio = \core\Application::$app->db->table('studios')->where('user_id', $userObj->id)->first();
         }
-        $studioName = $studio['name'] ?? 'StitchFlow';
+        $studioName = $studio['name'] ?? 'AtelierDesk';
         $studioLogo = !empty($studio['logo_path']) ? '/app/settings/logo' : null;
         
         $appBase = \core\Application::$app->controller;

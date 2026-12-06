@@ -65,7 +65,7 @@ HTML;
                                     </div>
                                 </td>
                                 <td valign="middle">
-                                    <span style="font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 16px; color: #FAF8F5;">StitchFlow</span>
+                                    <span style="font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 16px; color: #FAF8F5;">AtelierDesk</span>
                                 </td>
                             </tr>
                         </table>
@@ -88,8 +88,8 @@ HTML;
                     
                     <!-- Footer -->
                     <div style="border-top: 1px solid #F0ECE5; padding: 20px 32px; font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 11px; color: #9A94A0; background: #ffffff;">
-                        StitchFlow · Run your fashion business smarter · Lagos, Nigeria<br>
-                        You're receiving this because you created a StitchFlow account.
+                        AtelierDesk · Run your fashion business smarter · Lagos, Nigeria<br>
+                        You're receiving this because you created a AtelierDesk account.
                     </div>
                     
                 </div>

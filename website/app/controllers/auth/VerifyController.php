@@ -24,7 +24,7 @@ class VerifyController extends Controller
             }
             session()->setFlash('error', 'Invalid or expired verification code.');
         }
-        return $this->render('auth/verify', ['title' => 'Verify Account - StitchFlow']);
+        return $this->render('auth/verify', ['title' => 'Verify Account - AtelierDesk']);
     }
 
     public function resend()

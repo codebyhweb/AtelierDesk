@@ -26,7 +26,7 @@ export default function WelcomeScreen() {
 
       <View style={styles.center}>
         <LogoBadge size={76} />
-        <Text style={styles.title}>StitchFlow</Text>
+        <Text style={styles.title}>AtelierDesk</Text>
         <Text style={styles.tagline}>Run your fashion business smarter.</Text>
       </View>
 

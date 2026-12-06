@@ -5,7 +5,7 @@
   </div>
 
   <article class="prose prose-slate prose-lg max-w-none font-grotesk text-ink leading-relaxed">
-    <p>StitchFlow Inc. ("<strong>StitchFlow</strong>", "<strong>we</strong>", "<strong>us</strong>", or "<strong>our</strong>") respects your privacy and is committed to protecting the personal data of our users ("<strong>User</strong>", "<strong>you</strong>", or "<strong>your</strong>") and the end-customers whose data you manage through our platform. This Privacy Policy describes our practices regarding the collection, use, processing, and disclosure of personal data when you use the StitchFlow web application and associated services (the "<strong>Service</strong>").</p>
+    <p>AtelierDesk Inc. ("<strong>AtelierDesk</strong>", "<strong>we</strong>", "<strong>us</strong>", or "<strong>our</strong>") respects your privacy and is committed to protecting the personal data of our users ("<strong>User</strong>", "<strong>you</strong>", or "<strong>your</strong>") and the end-customers whose data you manage through our platform. This Privacy Policy describes our practices regarding the collection, use, processing, and disclosure of personal data when you use the AtelierDesk web application and associated services (the "<strong>Service</strong>").</p>
     
     <p>This policy complies with applicable data protection regulations, including the Nigerian Data Protection Regulation (NDPR) and other globally recognized privacy frameworks.</p>
 
@@ -32,7 +32,7 @@
     <p>We do not sell, rent, or trade your personal information. We may share data under the following limited circumstances:</p>
     <ul>
       <li><strong>Service Providers:</strong> With trusted third-party vendors (e.g., cloud hosting providers, payment gateways) who perform services on our behalf, under strict confidentiality agreements.</li>
-      <li><strong>Legal Requirements:</strong> If required to do so by law, court order, or governmental regulation, or to protect the rights, property, or safety of StitchFlow, our users, or the public.</li>
+      <li><strong>Legal Requirements:</strong> If required to do so by law, court order, or governmental regulation, or to protect the rights, property, or safety of AtelierDesk, our users, or the public.</li>
       <li><strong>Business Transfers:</strong> In connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business.</li>
     </ul>
 
@@ -52,6 +52,6 @@
     <p>We reserve the right to modify this Privacy Policy at any time. We will notify you of any material changes by posting the new policy on this page and updating the "Effective Date." Continued use of the Service after such modifications constitutes your acknowledgment of the modified policy.</p>
 
     <h2 class="font-serif text-2xl mt-8 mb-4">7. Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy or our data practices, please contact our Data Protection Officer at <strong>stitchflow@hwebtechnologies.com</strong> or at our physical address: 14 Fashion Avenue, Surulere, Lagos, Nigeria.</p>
+    <p>If you have any questions about this Privacy Policy or our data practices, please contact our Data Protection Officer at <strong>atelierdesk@hwebtechnologies.com</strong> or at our physical address: 14 Fashion Avenue, Surulere, Lagos, Nigeria.</p>
   </article>
 </main>

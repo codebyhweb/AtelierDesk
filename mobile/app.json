@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "StitchFlow",
-    "slug": "stitchflow",
+    "name": "AtelierDesk",
+    "slug": "atelierdesk",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "stitchflow",
+    "scheme": "atelierdesk",
     "userInterfaceStyle": "automatic",
     "extra": {
-      "apiUrl": "https://stitchflow.hwebtechnologies.com"
+      "apiUrl": "https://atelierdesk.hwebtechnologies.com"
     },
     "ios": {
       "supportsTablet": true
@@ -43,13 +43,13 @@
       [
         "expo-local-authentication",
         {
-          "faceIDPermission": "Allow StitchFlow to use Face ID to sign you in."
+          "faceIDPermission": "Allow AtelierDesk to use Face ID to sign you in."
         }
       ],
       [
         "expo-contacts",
         {
-          "contactsPermission": "Allow StitchFlow to access your contacts so you can add customers quickly."
+          "contactsPermission": "Allow AtelierDesk to access your contacts so you can add customers quickly."
         }
       ],
       [

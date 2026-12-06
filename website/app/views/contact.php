@@ -7,7 +7,7 @@
       <div class="space-y-6 font-grotesk text-ink">
         <div>
           <div class="font-semibold mb-1">Email us</div>
-          <a href="mailto:stitchflow@hwebtechnologies.com" class="text-iris hover:underline">stitchflow@hwebtechnologies.com</a>
+          <a href="mailto:atelierdesk@hwebtechnologies.com" class="text-iris hover:underline">atelierdesk@hwebtechnologies.com</a>
         </div>
         <div>
           <div class="font-semibold mb-1">Call us</div>

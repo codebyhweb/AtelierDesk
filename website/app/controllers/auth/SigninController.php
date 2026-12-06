@@ -32,7 +32,7 @@ class SigninController extends Controller
                 ]);
 
                 app()->login((object)$user);
-                session()->setFlash('success', 'Welcome back to StitchFlow!');
+                session()->setFlash('success', 'Welcome back to AtelierDesk!');
                 return redirect('/app/dashboard');
             }
             
@@ -48,6 +48,6 @@ class SigninController extends Controller
 
             session()->setFlash('error', 'Invalid email or password.');
         }
-        return $this->render('auth/signin', ['title' => 'Sign In - StitchFlow']);
+        return $this->render('auth/signin', ['title' => 'Sign In - AtelierDesk']);
     }
 }

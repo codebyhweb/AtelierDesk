@@ -28,7 +28,7 @@ class TrackingController extends Controller
         if (!$order) {
             // Render lookup screen
             return $this->render('home/tracking_search', [
-                'title' => 'Track Your Order - StitchFlow',
+                'title' => 'Track Your Order - AtelierDesk',
                 'searchedCode' => $uuid,
                 'notFound' => !empty($uuid)
             ]);
@@ -47,7 +47,7 @@ class TrackingController extends Controller
         $messages = $db->table('order_messages')->where('order_id', $order['id'])->orderBy('created_at', 'ASC')->get();
 
         return $this->render('home/tracking', [
-            'title' => 'Track Order - ' . ($studio['name'] ?? 'StitchFlow'),
+            'title' => 'Track Order - ' . ($studio['name'] ?? 'AtelierDesk'),
             'order' => $order,
             'customer' => $customer,
             'studio' => $studio ?: ['name' => 'Fashion Studio'],

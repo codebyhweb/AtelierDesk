@@ -108,7 +108,7 @@ class DashboardController extends AppBaseController
         }
 
         return $this->render('app/dashboard', [
-            'title' => 'Dashboard - StitchFlow App',
+            'title' => 'Dashboard - AtelierDesk App',
             'studio' => $studio,
             'announcements' => $db->fetchAll("SELECT * FROM announcements WHERE status = 'active' ORDER BY created_at DESC LIMIT 3"),
             'metrics' => [

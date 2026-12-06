@@ -45,4 +45,5 @@ Thumbs.db
 
 website/storage/
 mobile/.expo/
-flyers/*.zip
+flyers/
+"AtelierDesk ui/"

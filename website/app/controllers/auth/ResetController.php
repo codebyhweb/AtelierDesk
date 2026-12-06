@@ -22,14 +22,14 @@ class ResetController extends Controller
                     'name' => $user['first_name'],
                     'otp' => $otp
                 ]);
-                mailer()->sendBranded($user['email'], 'Reset your StitchFlow password', 'Reset your password', $emailContent);
+                mailer()->sendBranded($user['email'], 'Reset your AtelierDesk password', 'Reset your password', $emailContent);
             }
             
             // Set consistent response to prevent email enumeration
             session()->setFlash('success', 'If an account matches that email address, a recovery code has been sent.');
             return redirect('/auth/reset');
         }
-        return $this->render('auth/forget', ['title' => 'Forgot Password - StitchFlow']);
+        return $this->render('auth/forget', ['title' => 'Forgot Password - AtelierDesk']);
     }
 
     public function reset()
@@ -51,7 +51,7 @@ class ResetController extends Controller
             }
             session()->setFlash('error', 'Invalid or expired recovery code.');
         }
-        return $this->render('auth/reset', ['title' => 'Reset Password - StitchFlow']);
+        return $this->render('auth/reset', ['title' => 'Reset Password - AtelierDesk']);
     }
 
     public function resend()
@@ -78,7 +78,7 @@ class ResetController extends Controller
                 'name' => $user['first_name'] ?? '',
                 'otp' => $otp
             ]);
-            mailer()->sendBranded($email, 'Reset your StitchFlow password', 'Reset your password', $emailContent);
+            mailer()->sendBranded($email, 'Reset your AtelierDesk password', 'Reset your password', $emailContent);
             
             session()->setFlash('success', 'A new recovery code has been sent.');
             return redirect('/auth/reset');

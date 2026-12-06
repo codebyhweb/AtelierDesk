@@ -1,4 +1,4 @@
-# StitchFlow Mobile 📱
+# AtelierDesk Mobile 📱
 
 React Native app built with **Expo SDK 54** (React Native 0.81, React 19, expo-router v6, TypeScript).
 
@@ -39,14 +39,14 @@ Scan the QR code with **Expo Go** or launch a development build / emulator from 
 
 ## Talking to the backend (website/)
 
-The mobile app calls the StitchFlow API that will live in `website/`. The API
+The mobile app calls the AtelierDesk API that will live in `website/`. The API
 base URL is resolved in [`constants/config.ts`](constants/config.ts):
 
 1. `EXPO_PUBLIC_API_URL` env var (highest priority, inlined at build time)
 2. `app.json` → `expo.extra.apiUrl`
 3. Dev host auto-derived from Expo (`hostUri`) with the PHP port `7272` — so a
    physical device / emulator reaches your dev machine automatically
-4. Fallback: `https://stitchflow.hwebtechnologies.com`
+4. Fallback: `https://atelierdesk.hwebtechnologies.com`
 
 Use the typed client in [`lib/api.ts`](lib/api.ts) for all requests:
 
@@ -72,7 +72,7 @@ mobile/
     ui/                   # design system: button, text-field, card, logo, chip, avatar, screen…
     placeholder-screen.tsx
   constants/
-    theme.ts              # StitchFlow brand palette + semantic colors
+    theme.ts              # AtelierDesk brand palette + semantic colors
     typography.ts         # font families + type scale
   hooks/
   lib/                    # api client
@@ -81,7 +81,7 @@ mobile/
 
 ## Design system
 
-Converted from the StitchFlow brand book:
+Converted from the AtelierDesk brand book:
 
 - **Colours** — Iris `#0E7A66`, Ink `#1C1A22`, Terracotta `#C0714A`, Paper `#FAF8F5`,
   Slate `#6B6672`, Line `#E9E5DF`, plus status tones (paid / due / overdue)

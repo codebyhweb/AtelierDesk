@@ -20,7 +20,7 @@ $activeTab = $activeTab ?? 'dashboard';
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= htmlspecialchars($pageTitle ?? 'Survey Admin') ?> — StitchFlow</title>
+    <title><?= htmlspecialchars($pageTitle ?? 'Survey Admin') ?> — AtelierDesk</title>
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -72,7 +72,7 @@ $activeTab = $activeTab ?? 'dashboard';
                 </div>
                 <div>
                     <span class="font-grotesk font-bold text-base text-ink tracking-tight leading-none block">Survey Admin</span>
-                    <span class="text-[11px] text-slate font-sans">StitchFlow Insights</span>
+                    <span class="text-[11px] text-slate font-sans">AtelierDesk Insights</span>
                 </div>
             </div>
 

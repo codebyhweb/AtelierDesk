@@ -325,7 +325,7 @@ $activeAc = !empty($st['primary_color']) && $st['primary_color'] !== '#0E7A66' ?
     <div style="display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; font-size:12px; color:var(--mu); padding-top:20px; border-top:1px solid var(--ln);">
       <span>© <?= date('Y') ?> <?= htmlspecialchars($studioName) ?></span>
       <?php if ($showWatermark): ?>
-        <span>Powered by StitchFlow</span>
+        <span>Powered by AtelierDesk</span>
       <?php endif; ?>
     </div>
   </footer>

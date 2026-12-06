@@ -21,7 +21,7 @@ type TextFieldProps = TextInputProps & {
   containerStyle?: StyleProp<ViewStyle>;
 };
 
-/** StitchFlow labelled text field with a password visibility toggle. */
+/** AtelierDesk labelled text field with a password visibility toggle. */
 export function TextField({
   label,
   error,

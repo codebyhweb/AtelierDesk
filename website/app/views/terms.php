@@ -5,10 +5,10 @@
   </div>
 
   <article class="prose prose-slate prose-lg max-w-none font-grotesk text-ink leading-relaxed">
-    <p>These Terms of Service ("<strong>Terms</strong>") govern your access to and use of the StitchFlow software-as-a-service platform, website, and related applications (collectively, the "<strong>Service</strong>") provided by StitchFlow Inc. ("<strong>StitchFlow</strong>", "<strong>we</strong>", "<strong>us</strong>", or "<strong>our</strong>"). By accessing, registering for, or using the Service, you ("<strong>User</strong>" or "<strong>you</strong>") agree to be bound by these Terms. If you are entering into these Terms on behalf of a company or other legal entity, you represent that you have the authority to bind such entity to these Terms.</p>
+    <p>These Terms of Service ("<strong>Terms</strong>") govern your access to and use of the AtelierDesk software-as-a-service platform, website, and related applications (collectively, the "<strong>Service</strong>") provided by AtelierDesk Inc. ("<strong>AtelierDesk</strong>", "<strong>we</strong>", "<strong>us</strong>", or "<strong>our</strong>"). By accessing, registering for, or using the Service, you ("<strong>User</strong>" or "<strong>you</strong>") agree to be bound by these Terms. If you are entering into these Terms on behalf of a company or other legal entity, you represent that you have the authority to bind such entity to these Terms.</p>
 
     <h2 class="font-serif text-2xl mt-8 mb-4">1. Account Registration and Security</h2>
-    <p>To use the Service, you must register for an account. You agree to provide accurate, current, and complete information during the registration process. You are solely responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account. You must immediately notify StitchFlow of any unauthorized use of your account or any other breach of security.</p>
+    <p>To use the Service, you must register for an account. You agree to provide accurate, current, and complete information during the registration process. You are solely responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account. You must immediately notify AtelierDesk of any unauthorized use of your account or any other breach of security.</p>
 
     <h2 class="font-serif text-2xl mt-8 mb-4">2. Subscriptions, Billing, and Payments</h2>
     <p><strong>2.1. Fees:</strong> The Service is offered on a subscription basis. By subscribing, you agree to pay all applicable fees as set forth on our Pricing page. All fees are non-refundable, except as expressly provided in our 30-Day Money-Back Guarantee.</p>
@@ -16,7 +16,7 @@
     <p><strong>2.3. Taxes:</strong> All fees are exclusive of applicable national, state, or local taxes. You are responsible for paying all taxes associated with your purchases.</p>
 
     <h2 class="font-serif text-2xl mt-8 mb-4">3. User Content and Customer Data</h2>
-    <p>You retain all right, title, and interest in and to all data, text, images, measurements, and other content that you upload or input into the Service ("<strong>User Content</strong>"). You grant StitchFlow a worldwide, non-exclusive, royalty-free license to host, copy, transmit, and display User Content strictly as necessary for us to provide the Service to you. You represent and warrant that you have all necessary rights and consents to process your clients' data through our Service.</p>
+    <p>You retain all right, title, and interest in and to all data, text, images, measurements, and other content that you upload or input into the Service ("<strong>User Content</strong>"). You grant AtelierDesk a worldwide, non-exclusive, royalty-free license to host, copy, transmit, and display User Content strictly as necessary for us to provide the Service to you. You represent and warrant that you have all necessary rights and consents to process your clients' data through our Service.</p>
 
     <h2 class="font-serif text-2xl mt-8 mb-4">4. Prohibited Conduct</h2>
     <p>You agree not to use the Service to:</p>
@@ -29,7 +29,7 @@
     </ul>
 
     <h2 class="font-serif text-2xl mt-8 mb-4">5. Intellectual Property Rights</h2>
-    <p>The Service, including its "look and feel", source code, algorithms, templates, and trademarks, is the exclusive property of StitchFlow and its licensors. You are granted a limited, revocable, non-transferable license to use the Service in accordance with these Terms. No other rights are granted to you by implication or otherwise.</p>
+    <p>The Service, including its "look and feel", source code, algorithms, templates, and trademarks, is the exclusive property of AtelierDesk and its licensors. You are granted a limited, revocable, non-transferable license to use the Service in accordance with these Terms. No other rights are granted to you by implication or otherwise.</p>
 
     <h2 class="font-serif text-2xl mt-8 mb-4">6. Disclaimer of Warranties</h2>
     <p>THE SERVICE IS PROVIDED ON AN "AS-IS" AND "AS-AVAILABLE" BASIS. STITCHFLOW EXPRESSLY DISCLAIMS ALL WARRANTIES OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE SERVICE WILL BE UNINTERRUPTED, SECURE, OR ERROR-FREE.</p>

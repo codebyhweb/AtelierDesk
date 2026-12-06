@@ -2,7 +2,7 @@ import { API_BASE_URL } from '@/constants/config';
 import { getStoredToken } from '@/lib/storage';
 
 /**
- * Minimal typed fetch client for the StitchFlow backend (`website/`).
+ * Minimal typed fetch client for the AtelierDesk backend (`website/`).
  *
  * The PHP API currently exposes web routes; JSON endpoints are being built
  * in the `website/` project. This client is the shared contract the app

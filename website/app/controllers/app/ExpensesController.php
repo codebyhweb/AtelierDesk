@@ -19,7 +19,7 @@ class ExpensesController extends AppBaseController
             ->get();
 
         return $this->render('app/expenses', [
-            'title' => 'Expenses - StitchFlow',
+            'title' => 'Expenses - AtelierDesk',
             'studio' => $studio,
             'expenses' => $expenses
         ]);

@@ -1,5 +1,5 @@
 """
-StitchFlow Billboxx-Inspired Design Engine
+AtelierDesk Billboxx-Inspired Design Engine
 Implements:
 1. Mixed Typography: Ultra-bold Grotesk Sans + Flowing Editorial Italic Serif Display accents
 2. Halftone Dot Texture Overlay on Photos
@@ -181,9 +181,9 @@ def draw_curved_arrow(draw, start_xy, end_xy, color="#0A241D", width=4):
     draw.line([points[-1], p2], fill=color, width=width)
 
 
-def draw_stitchflow_logo(draw, x, y, theme="light"):
+def draw_atelierdesk_logo(draw, x, y, theme="light"):
     """
-    Draws official StitchFlow logo (the iconic 4-rounded-diamond icon + wordmark).
+    Draws official AtelierDesk logo (the iconic 4-rounded-diamond icon + wordmark).
     """
     fill_a = "#10B981" if theme == "light" else "#4FC3A1"
     fill_b = "#0A241D" if theme == "light" else "#FFFFFF"
@@ -199,5 +199,5 @@ def draw_stitchflow_logo(draw, x, y, theme="light"):
     
     # Wordmark
     font_logo = get_font(FONT_SANS_BOLD, 30)
-    draw.text((x + sz * 2 + gap + 16, y + 2), "StitchFlow", font=font_logo, fill=text_color)
+    draw.text((x + sz * 2 + gap + 16, y + 2), "AtelierDesk", font=font_logo, fill=text_color)
 

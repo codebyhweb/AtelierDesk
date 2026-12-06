@@ -7,7 +7,7 @@ $p = $payment ?? [];
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Receipt <?= htmlspecialchars($p['uuid']) ?> - StitchFlow</title>
+    <title>Receipt <?= htmlspecialchars($p['uuid']) ?> - AtelierDesk</title>
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
     <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">

@@ -25,7 +25,7 @@ type ButtonProps = {
   accessibilityLabel?: string;
 };
 
-/** StitchFlow button — variants from the brand book. */
+/** AtelierDesk button — variants from the brand book. */
 export function Button({
   label,
   onPress,

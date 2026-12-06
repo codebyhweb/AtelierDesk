@@ -24,7 +24,7 @@
     <p>Not all clients are equal. An Aso-ebi order for 10 bridesmaids requires significant coordination, fitting sessions, and inevitable last-minute changes. Always factor in a 15-20% margin on top of your standard profit percentage for complex group orders to cover the administrative headache.</p>
 
     <div class="bg-iris-light text-iris-dark p-6 rounded-xl my-8 font-medium">
-      Pro Tip: Use StitchFlow's financial dashboard to automatically track your expenses against revenue to see your true profit margins at a glance.
+      Pro Tip: Use AtelierDesk's financial dashboard to automatically track your expenses against revenue to see your true profit margins at a glance.
     </div>
   </article>
 </main>

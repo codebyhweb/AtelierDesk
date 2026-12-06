@@ -273,7 +273,7 @@ $selectedResponse = $viewId > 0 ? DBHelper::getResponseById($viewId) : null;
 </main>
 
 <footer class="border-t border-paper-dark/60 py-6 text-center text-xs text-slate font-sans mt-8">
-    StitchFlow Survey Management System &copy; 2026.
+    AtelierDesk Survey Management System &copy; 2026.
 </footer>
 
 <script> lucide.createIcons(); </script>

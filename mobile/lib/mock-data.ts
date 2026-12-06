@@ -9,7 +9,7 @@ import type {
 } from '@/lib/types';
 
 /**
- * Seed data mirroring the StitchFlow mobile prototype.
+ * Seed data mirroring the AtelierDesk mobile prototype.
  * Swap these for real data from the website/ API once endpoints exist.
  */
 

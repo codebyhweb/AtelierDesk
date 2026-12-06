@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""StitchFlow Stock Image Enhancer & Background Remover
+"""AtelierDesk Stock Image Enhancer & Background Remover
 
 Processes raw stock photos for social media flyers:
 1. Enhances degraded/compressed low-res images:
@@ -252,7 +252,7 @@ def process_file(
 
 
 def main():
-    parser = argparse.ArgumentParser(description="StitchFlow Stock Image Enhancer & Background Remover")
+    parser = argparse.ArgumentParser(description="AtelierDesk Stock Image Enhancer & Background Remover")
     parser.add_argument("--input", "-i", type=str, help="Specific image filename or path in flyers/stock image")
     parser.add_argument("--all", action="store_true", help="Process all images in flyers/stock image")
     parser.add_argument("--remove-bg", action="store_true", help="Remove background from image(s)")

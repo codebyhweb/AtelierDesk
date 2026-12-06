@@ -1,5 +1,5 @@
 """
-StitchFlow Complete 40-Flyer Campaign Generator
+AtelierDesk Complete 40-Flyer Campaign Generator
 Accurately implementing the Billboxx Design System:
 - Bold grotesque sans (Space Grotesk Bold) + flowing editorial italic serif accents (Instrument Serif Italic)
 - Distinct, varied photography across all photo flyers (No repeating the same photo!)
@@ -147,16 +147,16 @@ class BillboxxCanvas:
         self.draw.rounded_rectangle([x + sz + gap, y + sz + gap, x + sz * 2 + gap, y + sz * 2 + gap], radius=4, fill=fill_a)
         
         font = get_font(FONT_SANS_BOLD, 30)
-        self.draw.text((x + sz * 2 + gap + 16, y - 2), "StitchFlow", font=font, fill=text_color)
+        self.draw.text((x + sz * 2 + gap + 16, y - 2), "AtelierDesk", font=font, fill=text_color)
         
         # SVG
         self.svg_elements.append(f'''
-        <g id="stitchflow-logo">
+        <g id="atelierdesk-logo">
           <rect x="{x}" y="{y}" width="{sz}" height="{sz}" rx="4" fill="{fill_a}"/>
           <rect x="{x + sz + gap}" y="{y}" width="{sz}" height="{sz}" rx="4" fill="{fill_b}"/>
           <rect x="{x}" y="{y + sz + gap}" width="{sz}" height="{sz}" rx="4" fill="{fill_b}"/>
           <rect x="{x + sz + gap}" y="{y + sz + gap}" width="{sz}" height="{sz}" rx="4" fill="{fill_a}"/>
-          <text x="{x + sz * 2 + gap + 16}" y="{y + 24}" font-family="Space Grotesk" font-weight="700" font-size="30" fill="{text_color}" xml:space="preserve">StitchFlow</text>
+          <text x="{x + sz * 2 + gap + 16}" y="{y + 24}" font-family="Space Grotesk" font-weight="700" font-size="30" fill="{text_color}" xml:space="preserve">AtelierDesk</text>
         </g>
         ''')
 

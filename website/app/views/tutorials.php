@@ -1,7 +1,7 @@
 <main class="max-w-[1200px] mx-auto py-[clamp(40px,7vw,90px)] px-[clamp(20px,5vw,48px)] min-h-[60vh]">
   <div class="text-center max-w-[640px] mx-auto mb-16">
     <h1 class="font-serif font-normal text-[clamp(40px,5vw,60px)] mt-4 leading-tight tracking-tight">Video Tutorials</h1>
-    <p class="mt-4 text-lg text-slate leading-relaxed">Learn how to master StitchFlow in minutes.</p>
+    <p class="mt-4 text-lg text-slate leading-relaxed">Learn how to master AtelierDesk in minutes.</p>
   </div>
 
   <div class="grid md:grid-cols-2 gap-8">

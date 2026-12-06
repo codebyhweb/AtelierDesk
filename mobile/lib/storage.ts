@@ -1,9 +1,9 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
-const TOKEN_KEY = 'stitchflow.auth.token';
-const USER_KEY = 'stitchflow.auth.user';
-const AUTO_LOGIN_KEY = 'stitchflow.auth.autoLogin';
-const BIOMETRIC_KEY = 'stitchflow.auth.biometric';
+const TOKEN_KEY = 'atelierdesk.auth.token';
+const USER_KEY = 'atelierdesk.auth.user';
+const AUTO_LOGIN_KEY = 'atelierdesk.auth.autoLogin';
+const BIOMETRIC_KEY = 'atelierdesk.auth.biometric';
 
 /** Load the persisted API token (or null). */
 export async function getStoredToken(): Promise<string | null> {

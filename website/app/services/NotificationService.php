@@ -113,7 +113,7 @@ class NotificationService
         if ($to === '') {
             return;
         }
-        $appUrl = env('APP_URL', 'https://stitchflow.hwebtechnologies.com');
+        $appUrl = env('APP_URL', 'https://atelierdesk.hwebtechnologies.com');
         $content = \core\EmailTemplate::loadView('notification', [
             'event_label' => self::EVENTS[$event]['label'] ?? ucfirst(str_replace('_', ' ', $event)),
             'title' => $title,
@@ -122,10 +122,10 @@ class NotificationService
         ]);
         mailer()->sendBranded(
             $to,
-            $title . ' — StitchFlow',
+            $title . ' — AtelierDesk',
             $title,
             $content,
-            'Open StitchFlow',
+            'Open AtelierDesk',
             $appUrl . '/app/dashboard'
         );
     }

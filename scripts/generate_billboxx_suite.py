@@ -1,5 +1,5 @@
 """
-StitchFlow Full 40-Flyer Campaign Generator
+AtelierDesk Full 40-Flyer Campaign Generator
 Billboxx Design System Implementation:
 - Hero mixed typography: Space Grotesk Bold + Instrument Serif Italic accents
 - Diverse authentic photography (each photo flyer gets its OWN unique image!)
@@ -149,15 +149,15 @@ class Canvas:
         self.draw.rounded_rectangle([x + sz + gap, y + sz + gap, x + sz * 2 + gap, y + sz * 2 + gap], radius=4, fill=fill_a)
         
         font = get_font(FONT_SANS_BOLD, 30)
-        self.draw.text((x + sz * 2 + gap + 16, y - 2), "StitchFlow", font=font, fill=text_color)
+        self.draw.text((x + sz * 2 + gap + 16, y - 2), "AtelierDesk", font=font, fill=text_color)
         
         self.svg_elements.append(f'''
-        <g id="stitchflow-logo">
+        <g id="atelierdesk-logo">
           <rect x="{x}" y="{y}" width="{sz}" height="{sz}" rx="4" fill="{fill_a}"/>
           <rect x="{x + sz + gap}" y="{y}" width="{sz}" height="{sz}" rx="4" fill="{fill_b}"/>
           <rect x="{x}" y="{y + sz + gap}" width="{sz}" height="{sz}" rx="4" fill="{fill_b}"/>
           <rect x="{x + sz + gap}" y="{y + sz + gap}" width="{sz}" height="{sz}" rx="4" fill="{fill_a}"/>
-          <text x="{x + sz * 2 + gap + 16}" y="{y + 24}" font-family="Space Grotesk" font-weight="700" font-size="30" fill="{text_color}">StitchFlow</text>
+          <text x="{x + sz * 2 + gap + 16}" y="{y + 24}" font-family="Space Grotesk" font-weight="700" font-size="30" fill="{text_color}">AtelierDesk</text>
         </g>
         ''')
 
@@ -619,7 +619,7 @@ def make_flyer_09():
     c.draw_logo(80, 100, "dark")
     
     c.draw_text_line(80, 280, "MEET", FONT_SANS_BOLD, 78, WHITE)
-    c.draw_text_line(80, 365, "StitchFlow.", FONT_SERIF_ITALIC, 114, VIBRANT_MINT, is_italic=True)
+    c.draw_text_line(80, 365, "AtelierDesk.", FONT_SERIF_ITALIC, 114, VIBRANT_MINT, is_italic=True)
     
     c.draw_text_line(80, 540, "The business management platform built", FONT_SANS_BOLD, 36, WHITE)
     c.draw_text_line(80, 590, "for modern fashion brands.", FONT_SANS_BOLD, 36, WHITE)
@@ -637,7 +637,7 @@ def make_flyer_09():
     )
     
     c.draw_minimal_arrow(960, 1255, WHITE)
-    c.save("flyers/flyer-09-meet-stitchflow.png", "flyers/flyer-09-meet-stitchflow.svg")
+    c.save("flyers/flyer-09-meet-atelierdesk.png", "flyers/flyer-09-meet-atelierdesk.svg")
 
 
 # ==============================================================================
@@ -646,7 +646,7 @@ def make_flyer_09():
 def make_flyer_10():
     c = Canvas(PAPER_WHITE)
     c.draw_text_line(80, 100, "WHAT IS", FONT_SANS_BOLD, 74, DEEP_FOREST)
-    c.draw_text_line(80, 180, "StitchFlow?", FONT_SERIF_ITALIC, 96, VIBRANT_MINT, is_italic=True)
+    c.draw_text_line(80, 180, "AtelierDesk?", FONT_SERIF_ITALIC, 96, VIBRANT_MINT, is_italic=True)
     
     c.draw_text_line(80, 320, "One calm place to manage your fashion operations", FONT_SANS_BOLD, 34, DEEP_FOREST)
     c.draw_text_line(80, 365, "from the first measurement to final delivery.", FONT_SANS_BOLD, 34, DEEP_FOREST)
@@ -667,7 +667,7 @@ def make_flyer_10():
 
     c.draw_logo(80, 1240, "light")
     c.draw_minimal_arrow(960, 1255, DEEP_FOREST)
-    c.save("flyers/flyer-10-what-is-stitchflow.png", "flyers/flyer-10-what-is-stitchflow.svg")
+    c.save("flyers/flyer-10-what-is-atelierdesk.png", "flyers/flyer-10-what-is-atelierdesk.svg")
 
 
 # ==============================================================================
@@ -851,7 +851,7 @@ def make_flyer_16():
         80, 880, 920, 240,
         [
             "Great fashion businesses run on clear numbers and clean records.",
-            "StitchFlow keeps deposits, balances and expenses clear so you",
+            "AtelierDesk keeps deposits, balances and expenses clear so you",
             "never have to guess your profit margins."
         ],
         bg_color=VIBRANT_MINT,
@@ -943,7 +943,7 @@ def make_flyer_19():
         [
             "The countdown is almost over.",
             "Experience structured, professional fashion management.",
-            "Welcome to StitchFlow."
+            "Welcome to AtelierDesk."
         ],
         bg_color="#0E7A66",
         text_color=WHITE,
@@ -971,7 +971,7 @@ def make_flyer_20():
         [
             "Bring structure to your orders, clients, and measurements.",
             "Available now for bespoke tailors, ateliers, and labels.",
-            "Get started today at @stitchflowapp."
+            "Get started today at @atelierdeskapp."
         ],
         bg_color=VIBRANT_MINT,
         text_color=WHITE,
@@ -979,7 +979,7 @@ def make_flyer_20():
     )
     
     c.draw_minimal_arrow(960, 1255, WHITE)
-    c.save("flyers/flyer-20-stitchflow-officially-live.png", "flyers/flyer-20-stitchflow-officially-live.svg")
+    c.save("flyers/flyer-20-atelierdesk-officially-live.png", "flyers/flyer-20-atelierdesk-officially-live.svg")
 
 
 # ==============================================================================
@@ -1000,7 +1000,7 @@ def make_flyer_21():
         [
             "When measurements, production milestones, and deposits are",
             "centralized in one calm system, you save hours each week.",
-            "Focus on designing. Let StitchFlow handle the operations."
+            "Focus on designing. Let AtelierDesk handle the operations."
         ],
         bg_color=VIBRANT_MINT,
         text_color=WHITE,
@@ -1089,7 +1089,7 @@ def make_flyer_24():
     c.draw_asterisk_card(
         80, 760, 920, 240,
         [
-            "It's time to discover StitchFlow.",
+            "It's time to discover AtelierDesk.",
             "Keep customer measurements, order deadlines, and financial balances",
             "at your fingertips from any device."
         ],
@@ -1166,7 +1166,7 @@ def make_flyer_26():
         80, 940, 920, 200,
         [
             "Keep your fashion business more organized.",
-            "Meet StitchFlow and eliminate production blindspots."
+            "Meet AtelierDesk and eliminate production blindspots."
         ],
         bg_color=DEEP_FOREST,
         text_color=WHITE,
@@ -1255,7 +1255,7 @@ def make_flyer_29():
         80, 920, 920, 220,
         [
             "Customers. Orders. Production. Staff. Payments.",
-            "Your business needs structure. Get to know StitchFlow."
+            "Your business needs structure. Get to know AtelierDesk."
         ],
         bg_color=VIBRANT_MINT,
         text_color=WHITE,
@@ -1282,7 +1282,7 @@ def make_flyer_30():
         80, 900, 920, 220,
         [
             "Meet a more organized approach to running your fashion business.",
-            "Explore StitchFlow today."
+            "Explore AtelierDesk today."
         ],
         bg_color="#0E7A66",
         text_color=WHITE,
@@ -1311,7 +1311,7 @@ def make_flyer_31():
         [
             "When measurements are digitized and orders are tracked,",
             "you eliminate costly remakes and build trust with clients.",
-            "StitchFlow makes record-keeping effortless."
+            "AtelierDesk makes record-keeping effortless."
         ],
         bg_color=VIBRANT_MINT,
         text_color=WHITE,
@@ -1421,7 +1421,7 @@ def make_flyer_35():
 
     c.draw_speech_bubble(
         80, 540, 440, 110,
-        "Manage smarter with StitchFlow.",
+        "Manage smarter with AtelierDesk.",
         font_size=24,
         bg_color=VIBRANT_MINT,
         text_color=WHITE,
@@ -1458,7 +1458,7 @@ def make_flyer_36():
         80, 880, 920, 220,
         [
             "Bring structure to your fashion operations.",
-            "Experience the calm flow of StitchFlow."
+            "Experience the calm flow of AtelierDesk."
         ],
         bg_color=VIBRANT_MINT,
         text_color=WHITE,
@@ -1483,7 +1483,7 @@ def make_flyer_37():
     
     c.draw_speech_bubble(
         80, 360, 460, 130,
-        "StitchFlow adapts to your size",
+        "AtelierDesk adapts to your size",
         font_size=28,
         bg_color=WHITE,
         text_color=DEEP_FOREST,
@@ -1524,7 +1524,7 @@ def make_flyer_38():
         [
             "Built with love for modern ateliers, independent designers,",
             "and bespoke tailors who value precision and craft.",
-            "Experience StitchFlow today."
+            "Experience AtelierDesk today."
         ],
         bg_color="#0E7A66",
         text_color=WHITE,
@@ -1568,7 +1568,7 @@ def make_flyer_39():
     )
     
     c.draw_minimal_arrow(960, 1255, DEEP_FOREST)
-    c.save("flyers/flyer-39-have-you-discovered-stitchflow.png", "flyers/flyer-39-have-you-discovered-stitchflow.svg")
+    c.save("flyers/flyer-39-have-you-discovered-atelierdesk.png", "flyers/flyer-39-have-you-discovered-atelierdesk.svg")
 
 
 # ==============================================================================
@@ -1587,9 +1587,9 @@ def make_flyer_40():
         80, 760, 920, 280,
         [
             "From your first bespoke client to hundreds of monthly orders,",
-            "StitchFlow is the foundation that keeps your business running smoothly.",
+            "AtelierDesk is the foundation that keeps your business running smoothly.",
             "Welcome to the new standard in fashion management.",
-            "Follow @stitchflowapp."
+            "Follow @atelierdeskapp."
         ],
         bg_color=VIBRANT_MINT,
         text_color=WHITE,
@@ -1601,7 +1601,7 @@ def make_flyer_40():
 
 
 def generate_all():
-    print("=== Generating All 40 StitchFlow Flyers (Billboxx Style: Halftone + Stickers + Mixed Fonts) ===")
+    print("=== Generating All 40 AtelierDesk Flyers (Billboxx Style: Halftone + Stickers + Mixed Fonts) ===")
     make_flyer_01()
     make_flyer_02()
     make_flyer_03()

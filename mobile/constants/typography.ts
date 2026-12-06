@@ -1,5 +1,5 @@
 /**
- * StitchFlow typography — from the brand book.
+ * AtelierDesk typography — from the brand book.
  *
  * - Space Grotesk → wordmark, UI labels, numbers & measurements
  * - Manrope         → body & long-form reading

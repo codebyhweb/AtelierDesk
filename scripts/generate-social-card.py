@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 ICON_PATH = ROOT / "mobile" / "assets" / "images" / "icon.png"
-OUTPUT_PATH = ROOT / "website" / "assets" / "stitchflow-social.png"
+OUTPUT_PATH = ROOT / "website" / "assets" / "atelierdesk-social.png"
 WIDTH, HEIGHT = 1200, 630
 
 PAPER = "#FAF8F5"
@@ -47,7 +47,7 @@ def main() -> None:
     icon.thumbnail((70, 70), Image.Resampling.LANCZOS)
     image.paste(icon, (72, 62))
 
-    draw.text((158, 70), "StitchFlow", font=load_font(34, bold=True), fill=INK)
+    draw.text((158, 70), "AtelierDesk", font=load_font(34, bold=True), fill=INK)
     draw.text(
         (74, 190),
         "BUILT FOR FASHION STUDIOS IN NIGERIA",
@@ -93,7 +93,7 @@ def main() -> None:
         if index < len(rows) - 1:
             draw.line((876, top + 68, 1086, top + 68), fill=LINE, width=1)
 
-    draw.text((812, 508), "stitchflow.hwebtechnologies.com", font=load_font(13), fill=IRIS_DARK)
+    draw.text((812, 508), "atelierdesk.hwebtechnologies.com", font=load_font(13), fill=IRIS_DARK)
 
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     image.save(OUTPUT_PATH, format="PNG", optimize=True)

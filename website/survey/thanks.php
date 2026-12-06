@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thank You — StitchFlow Survey</title>
+    <title>Thank You — AtelierDesk Survey</title>
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -51,7 +51,7 @@
         <div class="w-[34px] h-[34px] rounded-[10px] bg-gradient-to-br from-iris to-iris-dark flex items-center justify-center">
           <svg viewBox="0 0 48 48" width="20" height="20" fill="none"><line x1="11" y1="37" x2="37" y2="11" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="2 6"></line><circle cx="37" cy="11" r="3.6" fill="#fff"></circle><circle cx="11" cy="37" r="2.8" fill="#fff"></circle></svg>
         </div>
-        <span class="font-grotesk font-semibold text-lg text-ink">StitchFlow</span>
+        <span class="font-grotesk font-semibold text-lg text-ink">AtelierDesk</span>
       </a>
       
     </nav>
@@ -70,7 +70,7 @@
                 </span>
                 <h1 class="text-4xl sm:text-5xl font-serif text-ink tracking-tight">Thank You For Your Feedback!</h1>
                 <p class="text-slate text-sm sm:text-base leading-relaxed max-w-lg mx-auto font-sans">
-                    Your insights directly influence how we build StitchFlow to eliminate operational bottlenecks for fashion studios.
+                    Your insights directly influence how we build AtelierDesk to eliminate operational bottlenecks for fashion studios.
                 </p>
             </div>
 
@@ -104,7 +104,7 @@
 
     <!-- Footer -->
     <footer class="border-t border-paper-dark/60 py-6 text-center text-xs text-slate font-sans">
-        © 2026 StitchFlow & H-Web Technologies Limited. All Rights Reserved.
+        © 2026 AtelierDesk & H-Web Technologies Limited. All Rights Reserved.
     </footer>
 
     <script> lucide.createIcons(); </script>

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>StitchFlow — Product & Workflow Survey</title>
+    <title>AtelierDesk — Product & Workflow Survey</title>
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -74,7 +74,7 @@
         <div class="w-[34px] h-[34px] rounded-[10px] bg-gradient-to-br from-iris to-iris-dark flex items-center justify-center">
           <svg viewBox="0 0 48 48" width="20" height="20" fill="none"><line x1="11" y1="37" x2="37" y2="11" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="2 6"></line><circle cx="37" cy="11" r="3.6" fill="#fff"></circle><circle cx="11" cy="37" r="2.8" fill="#fff"></circle></svg>
         </div>
-        <span class="font-grotesk font-semibold text-lg text-ink">StitchFlow</span>
+        <span class="font-grotesk font-semibold text-lg text-ink">AtelierDesk</span>
       </a>
     </nav>
 
@@ -88,7 +88,7 @@
             </div>
             <h1 class="text-4xl sm:text-5xl font-serif text-ink tracking-tight">Fashion Business & Product Survey</h1>
             <p class="text-slate text-sm sm:text-base mt-1.5 max-w-2xl font-sans">
-                Help us tailor StitchFlow to your exact studio workflow. 4 quick sections.
+                Help us tailor AtelierDesk to your exact studio workflow. 4 quick sections.
             </p>
         </div>
 
@@ -294,7 +294,7 @@
                     </div>
 
                     <div>
-                        <label class="block text-xs font-grotesk font-bold text-ink mb-2">Would you use StitchFlow in your business? <span class="text-terracotta">*</span></label>
+                        <label class="block text-xs font-grotesk font-bold text-ink mb-2">Would you use AtelierDesk in your business? <span class="text-terracotta">*</span></label>
                         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
                             <label class="bg-paper p-3 rounded-xl border border-paper-dark flex items-center gap-2 cursor-pointer hover:border-iris transition">
                                 <input type="radio" name="willingness_to_use" value="Definitely" required class="accent-iris">
@@ -317,7 +317,7 @@
 
                     <div class="bg-paper p-4 rounded-xl border border-paper-dark">
                         <label class="block text-xs font-grotesk font-bold text-ink mb-2">
-                            If StitchFlow saved you several hours every week, which monthly price feels reasonable? <span class="text-terracotta">*</span>
+                            If AtelierDesk saved you several hours every week, which monthly price feels reasonable? <span class="text-terracotta">*</span>
                         </label>
                         <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mt-2.5">
                             <label class="bg-white p-3 rounded-xl border border-paper-dark flex items-center gap-2 cursor-pointer hover:border-iris transition">
@@ -352,7 +352,7 @@
                         <h2 class="text-2xl font-serif text-ink flex items-center gap-2">
                             <i data-lucide="rocket" class="w-5 h-5 text-iris"></i> Section 4: Early Access & Contact
                         </h2>
-                        <p class="text-xs text-slate mt-0.5">Reserve your early access spot when StitchFlow launches.</p>
+                        <p class="text-xs text-slate mt-0.5">Reserve your early access spot when AtelierDesk launches.</p>
                     </div>
 
                     <div class="bg-paper p-4 rounded-xl border border-paper-dark">
@@ -415,7 +415,7 @@
 
     <!-- Footer -->
     <footer class="border-t border-paper-dark/60 py-6 text-center text-xs text-slate font-sans">
-        © 2026 StitchFlow & H-Web Technologies Limited. All Rights Reserved.
+        © 2026 AtelierDesk & H-Web Technologies Limited. All Rights Reserved.
     </footer>
 
     <script>

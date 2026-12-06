@@ -156,7 +156,7 @@ class AuthController extends ApiController
             'token' => $token,
             'user' => $this->publicUser($user),
             'studio' => $studio,
-        ], 'Email verified. Welcome to StitchFlow!');
+        ], 'Email verified. Welcome to AtelierDesk!');
     }
 
     /** POST /api/auth/resend-verification */

@@ -64,7 +64,7 @@ class CustomersController extends AppBaseController
         }
 
         return $this->render('app/customers', [
-            'title' => 'Customers - StitchFlow App',
+            'title' => 'Customers - AtelierDesk App',
             'studio' => $studio,
             'customers' => $customers,
             'countries' => $db->table('countries')->orderBy('name', 'ASC')->get(),
@@ -81,7 +81,7 @@ class CustomersController extends AppBaseController
         $customers = $db->fetchAll("SELECT * FROM customers WHERE studio_id = ? AND is_archived = 0 ORDER BY created_at DESC", [$studio['id']]);
 
         return $this->render('app/customers', [
-            'title' => 'New Customer - StitchFlow App',
+            'title' => 'New Customer - AtelierDesk App',
             'studio' => $studio,
             'customers' => $customers,
             'countries' => $db->table('countries')->orderBy('name', 'ASC')->get(),
@@ -154,7 +154,7 @@ class CustomersController extends AppBaseController
         }
 
         return $this->render('app/customer_detail', [
-            'title' => $customer['name'] . ' - StitchFlow App',
+            'title' => $customer['name'] . ' - AtelierDesk App',
             'studio' => $studio,
             'activeCustomer' => $customer,
             'activeOrders' => $activeOrders,

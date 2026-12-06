@@ -1,5 +1,5 @@
 <?php
-$title = $title ?? 'Products & Catalog - Storefront - StitchFlow';
+$title = $title ?? 'Products & Catalog - Storefront - AtelierDesk';
 $cats = $categories ?? [];
 $prods = $products ?? [];
 $st = $settings ?? [];

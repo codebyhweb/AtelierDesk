@@ -124,7 +124,7 @@ $colors = [
                 </div>
                 <div>
                     <label class="block text-[13px] font-semibold text-ink mb-1.5">Temporary Password</label>
-                    <input type="text" name="password" required value="StitchFlow123" class="w-full bg-paper/30 border border-paper-dark rounded-[10px] px-3.5 py-2.5 font-grotesk text-[14px] text-ink focus:outline-none focus:border-iris transition-colors">
+                    <input type="text" name="password" required value="AtelierDesk123" class="w-full bg-paper/30 border border-paper-dark rounded-[10px] px-3.5 py-2.5 font-grotesk text-[14px] text-ink focus:outline-none focus:border-iris transition-colors">
                 </div>
             </div>
             

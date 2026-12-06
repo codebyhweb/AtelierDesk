@@ -39,7 +39,7 @@ class BillingController extends AppBaseController
         $invoices = $db->table('invoices')->where('studio_id', $studio['id'])->orderBy('created_at', 'DESC')->get();
 
         return $this->render('app/billing', [
-            'title' => 'Billing & Subscriptions - StitchFlow',
+            'title' => 'Billing & Subscriptions - AtelierDesk',
             'studio' => $studio,
             'subscription' => $subscription,
             'billingDetails' => $billingDetails,
@@ -138,7 +138,7 @@ class BillingController extends AppBaseController
         )[0] ?? null;
 
         return $this->render('app/billing_receipt', [
-            'title' => 'Receipt - StitchFlow',
+            'title' => 'Receipt - AtelierDesk',
             'studio' => $studio,
             'invoice' => $invoice,
             'subscription' => $sub,

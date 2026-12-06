@@ -112,7 +112,7 @@ class ReportsController extends AppBaseController
 
         return $this->render('app/reports', [
             'layout' => 'app',
-            'title' => 'Reports - StitchFlow',
+            'title' => 'Reports - AtelierDesk',
             'studio' => $studio,
             'user' => app()->user,
             'reportsData' => $reportsData
@@ -136,7 +136,7 @@ class ReportsController extends AppBaseController
             ORDER BY o.created_at DESC
         ", [$studioId]);
 
-        $filename = "stitchflow_orders_" . date('Y-m-d') . ".csv";
+        $filename = "atelierdesk_orders_" . date('Y-m-d') . ".csv";
 
         header('Content-Type: text/csv; charset=utf-8');
         header('Content-Disposition: attachment; filename="' . $filename . '"');

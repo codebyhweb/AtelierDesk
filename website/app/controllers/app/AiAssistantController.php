@@ -25,7 +25,7 @@ class AiAssistantController extends AppBaseController
         $studio = $this->getStudioData();
 
         return $this->render('app/ai_assistant', [
-            'title' => 'AI Assistant - StitchFlow',
+            'title' => 'AI Assistant - AtelierDesk',
             'studio' => $studio,
             'apiKeyConfigured' => !empty($this->apiKey)
         ]);

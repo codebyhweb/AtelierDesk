@@ -4,7 +4,7 @@ Canvas: 1080 x 1350 px (Instagram portrait 4:5)
 Photo-led layout with ultra-sharp AI-generated fashion designer portrait.
 Guaranteed:
 - ZERO image covering text (strict column bounds with 40px buffer)
-- ZERO black arrows (clean handle pill @stitchflowapp)
+- ZERO black arrows (clean handle pill @atelierdeskapp)
 - ZERO pre-launch phase clutter
 - High contrast, crisp typography
 """
@@ -92,7 +92,7 @@ def draw_logo(img: Image.Image, x: int, y: int, size: int = 54, text_color=INK) 
     
     img.paste(badge, (x, y), badge)
     draw = ImageDraw.Draw(img)
-    draw.text((x + size + 16, y + (size - 34) // 2), "StitchFlow", font=get_font("SpaceGrotesk-Bold.ttf", 32, weight=700), fill=text_color)
+    draw.text((x + size + 16, y + (size - 34) // 2), "AtelierDesk", font=get_font("SpaceGrotesk-Bold.ttf", 32, weight=700), fill=text_color)
 
 
 def wrap_text(text: str, font: ImageFont.FreeTypeFont, max_width: int):
@@ -224,7 +224,7 @@ def render():
     
     # Right handle pill (NO ARROW)
     font_h = get_font("SpaceGrotesk-Bold.ttf", 22, weight=700)
-    h_text = "@stitchflowapp"
+    h_text = "@atelierdeskapp"
     bbox = font_h.getbbox(h_text)
     hw = (bbox[2] - bbox[0]) + 44
     hh = 50

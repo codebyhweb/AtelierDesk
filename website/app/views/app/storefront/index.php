@@ -1,5 +1,5 @@
 <?php
-$title = $title ?? 'Storefront - StitchFlow';
+$title = $title ?? 'Storefront - AtelierDesk';
 $st = $settings ?? [];
 $slug = $st['slug'] ?? 'my-store';
 $storeUrl = '/store/' . htmlspecialchars($slug);

@@ -1,6 +1,6 @@
 Hi <?= htmlspecialchars($name ?? '') ?>,<br><br>
 
-Thanks for creating your StitchFlow account.<br><br>
+Thanks for creating your AtelierDesk account.<br><br>
 
 To keep your account secure and unlock all features, please use the verification code below:<br><br>
 
@@ -12,4 +12,4 @@ If you didn't create this account, you can safely ignore this email.<br><br>
 
 This verification code expires in <strong>24 hours</strong>.<br><br>
 
-See you inside StitchFlow.
+See you inside AtelierDesk.

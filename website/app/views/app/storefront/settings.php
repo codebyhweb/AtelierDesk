@@ -1,5 +1,5 @@
 <?php
-$title = $title ?? 'Theme & Store Customization - StitchFlow';
+$title = $title ?? 'Theme & Store Customization - AtelierDesk';
 $st = $settings ?? [];
 $pay = $payments ?? [];
 $allThemes = $themes ?? \app\services\StorefrontThemes::all();
@@ -45,7 +45,7 @@ $depositPercent = $pay['deposit_percent'] ?? '50%';
 
     <form method="POST" action="/app/storefront/settings" enctype="multipart/form-data" class="space-y-8" id="storeSettingsForm">
         
-        <!-- 1. Storefront Design & 10 Templates (Direct from StitchFlow App UI) -->
+        <!-- 1. Storefront Design & 10 Templates (Direct from AtelierDesk App UI) -->
         <div class="bg-white border border-paper-dark rounded-3xl p-6 md:p-8 shadow-sm space-y-7">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-paper-dark pb-5">
                 <div>
@@ -126,10 +126,10 @@ $depositPercent = $pay['deposit_percent'] ?? '50%';
                         <input type="text" name="announcement_bar" value="<?= htmlspecialchars($st['announcement_bar'] ?: 'Free Lagos delivery on orders over ₦100,000 · Made-to-measure available') ?>" placeholder="e.g. Free Lagos delivery on orders over ₦100,000" class="w-full px-4 py-2.5 rounded-xl border border-paper-dark bg-white text-[13.5px] text-ink focus:outline-none focus:border-iris">
                     </div>
 
-                    <!-- "Powered by StitchFlow" Watermark Toggle -->
+                    <!-- "Powered by AtelierDesk" Watermark Toggle -->
                     <div class="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                         <div>
-                            <div class="font-grotesk font-semibold text-[14px] text-ink">“Powered by StitchFlow” Watermark</div>
+                            <div class="font-grotesk font-semibold text-[14px] text-ink">“Powered by AtelierDesk” Watermark</div>
                             <div class="text-[12.5px] text-slate font-sans">Displayed elegantly in the footer of your public storefront.</div>
                         </div>
                         <div class="flex items-center gap-3 shrink-0">
@@ -181,7 +181,7 @@ $depositPercent = $pay['deposit_percent'] ?? '50%';
                         <span class="bg-paper px-3.5 py-2.5 text-slate text-[13px] border-r border-paper-dark font-mono">/store/</span>
                         <input type="text" name="slug" required value="<?= htmlspecialchars($st['slug'] ?? '') ?>" class="w-full px-3 py-2.5 text-[14px] text-ink outline-none font-mono">
                     </div>
-                    <span class="text-[11.5px] text-slate mt-1 block">Live link: <strong>https://stitchflow.app/store/<?= htmlspecialchars($st['slug'] ?? 'my-studio') ?></strong></span>
+                    <span class="text-[11.5px] text-slate mt-1 block">Live link: <strong>https://atelierdesk.example/store/<?= htmlspecialchars($st['slug'] ?? 'my-studio') ?></strong></span>
                 </div>
             </div>
 
@@ -234,12 +234,12 @@ $depositPercent = $pay['deposit_percent'] ?? '50%';
             </div>
         </div>
 
-        <!-- 3. Custom Domain Configuration (StitchFlow App UI Line 821) -->
+        <!-- 3. Custom Domain Configuration (AtelierDesk App UI Line 821) -->
         <div class="bg-white border border-paper-dark rounded-3xl p-6 md:p-8 shadow-sm space-y-6">
             <div class="border-b border-paper-dark pb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                 <div>
                     <h2 class="font-serif text-2xl text-ink">Web Address & Custom Domain</h2>
-                    <p class="text-slate text-[13.5px] font-sans">Connect a custom domain like yourstudio.com or use your free StitchFlow subdomain.</p>
+                    <p class="text-slate text-[13.5px] font-sans">Connect a custom domain like yourstudio.com or use your free AtelierDesk subdomain.</p>
                 </div>
                 <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 font-grotesk text-xs font-semibold">
                     <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
@@ -250,8 +250,8 @@ $depositPercent = $pay['deposit_percent'] ?? '50%';
             <!-- Free Subdomain Box -->
             <div class="border border-paper-dark rounded-2xl p-4 bg-[#FAF8F5] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div>
-                    <span class="text-xs text-slate uppercase font-grotesk tracking-wider font-semibold">Free StitchFlow Subdomain</span>
-                    <div class="font-grotesk font-bold text-base text-ink mt-0.5"><?= htmlspecialchars($storeSlug) ?>.stitchflow.store</div>
+                    <span class="text-xs text-slate uppercase font-grotesk tracking-wider font-semibold">Free AtelierDesk Subdomain</span>
+                    <div class="font-grotesk font-bold text-base text-ink mt-0.5"><?= htmlspecialchars($storeSlug) ?>.atelierdesk.store</div>
                 </div>
                 <a href="/store/<?= htmlspecialchars($storeSlug) ?>" target="_blank" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg border border-paper-dark bg-white font-grotesk text-xs font-semibold text-ink hover:border-iris transition-colors">
                     Visit Link ↗
@@ -283,13 +283,13 @@ $depositPercent = $pay['deposit_percent'] ?? '50%';
                     <div class="grid grid-cols-3 gap-2 px-4 py-3 border-t border-paper-dark font-mono bg-white">
                         <span class="font-bold text-ink">CNAME</span>
                         <span>www</span>
-                        <span class="text-iris">stores.stitchflow.app</span>
+                        <span class="text-iris">stores.atelierdesk.example</span>
                     </div>
                 </div>
             </div>
         </div>
 
-        <!-- 4. Checkout & Payment Methods (StitchFlow App UI Line 848) -->
+        <!-- 4. Checkout & Payment Methods (AtelierDesk App UI Line 848) -->
         <div class="bg-white border border-paper-dark rounded-3xl p-6 md:p-8 shadow-sm space-y-6">
             <div class="border-b border-paper-dark pb-4">
                 <h2 class="font-serif text-2xl text-ink">Checkout & Payment Methods</h2>

@@ -12,7 +12,7 @@ class AdminAuthController extends Controller
     public function login()
     {
         return $this->render('admin/login', [
-            'title' => 'SuperAdmin Login - StitchFlow'
+            'title' => 'SuperAdmin Login - AtelierDesk'
         ]);
     }
 

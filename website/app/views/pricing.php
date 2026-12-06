@@ -15,7 +15,7 @@
       
       <div class="grid md:grid-cols-[1fr_auto] gap-10 items-center border-b border-paper-dark pb-8 mb-8">
         <div>
-          <h2 class="font-grotesk font-bold text-2xl text-ink mb-2">StitchFlow Unlimited</h2>
+          <h2 class="font-grotesk font-bold text-2xl text-ink mb-2">AtelierDesk Unlimited</h2>
           <p class="text-slate">The complete operating system for your fashion studio.</p>
         </div>
         <div class="text-right">
@@ -85,13 +85,13 @@
     <div class="max-w-[1000px] mx-auto px-[clamp(20px,5vw,48px)]">
       <div class="grid md:grid-cols-2 gap-16 items-center">
         <div>
-          <h2 class="font-serif font-normal text-[clamp(32px,4vw,48px)] leading-tight mb-6">StitchFlow pays for itself in the first week.</h2>
+          <h2 class="font-serif font-normal text-[clamp(32px,4vw,48px)] leading-tight mb-6">AtelierDesk pays for itself in the first week.</h2>
           <p class="text-paper/70 text-lg leading-relaxed mb-6">Think about the cost of a single ruined fabric because a measurement was written incorrectly. Think about the stress of a delayed Aso-ebi delivery.</p>
           <p class="text-paper/70 text-lg leading-relaxed">For just ₦10,000 a month—less than the profit on a single garment—you get complete peace of mind, happier clients, and a more organized team.</p>
         </div>
         <div class="bg-paper text-ink rounded-2xl p-8 transform rotate-2">
           <div class="text-4xl font-serif text-[#C0503F] mb-4">"We saved 15 hours a week."</div>
-          <p class="font-grotesk text-slate mb-6">"Before StitchFlow, I spent my weekends compiling invoices and searching through WhatsApp for design pictures. Now, it takes me 5 minutes. The ₦10,000 monthly fee is the best investment I've made in my business."</p>
+          <p class="font-grotesk text-slate mb-6">"Before AtelierDesk, I spent my weekends compiling invoices and searching through WhatsApp for design pictures. Now, it takes me 5 minutes. The ₦10,000 monthly fee is the best investment I've made in my business."</p>
           <div class="font-grotesk font-semibold">— Bisola, Lead Designer</div>
         </div>
       </div>
@@ -104,7 +104,7 @@
       <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
     </div>
     <h2 class="font-serif font-normal text-3xl mb-4 text-ink">30-Day Money-Back Guarantee</h2>
-    <p class="text-lg text-slate leading-relaxed">We're confident StitchFlow will change how you run your studio. If you subscribe and decide it's not for you within the first 30 days, we'll refund your payment in full. No questions asked.</p>
+    <p class="text-lg text-slate leading-relaxed">We're confident AtelierDesk will change how you run your studio. If you subscribe and decide it's not for you within the first 30 days, we'll refund your payment in full. No questions asked.</p>
   </section>
 
   <!-- Section 6: FAQ -->
@@ -116,7 +116,7 @@
       <div class="space-y-8">
         <div class="border-b border-paper-dark pb-8">
           <h3 class="font-grotesk font-semibold text-xl text-ink mb-3">Do I pay extra to add my tailors?</h3>
-          <p class="text-slate leading-relaxed">No. We believe your whole team should be on StitchFlow. You can add as many tailors, apprentices, and managers as you want for the same flat ₦10,000/mo fee.</p>
+          <p class="text-slate leading-relaxed">No. We believe your whole team should be on AtelierDesk. You can add as many tailors, apprentices, and managers as you want for the same flat ₦10,000/mo fee.</p>
         </div>
         <div class="border-b border-paper-dark pb-8">
           <h3 class="font-grotesk font-semibold text-xl text-ink mb-3">How do I pay?</h3>

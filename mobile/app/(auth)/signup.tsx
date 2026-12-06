@@ -87,7 +87,7 @@ export default function SignupScreen() {
         <Button label="Create account" loading={loading} onPress={submit} style={styles.cta} />
 
         <Text style={styles.terms}>
-          By continuing you agree to StitchFlow's Terms &amp; Privacy Policy.
+          By continuing you agree to AtelierDesk's Terms &amp; Privacy Policy.
         </Text>
       </View>
 

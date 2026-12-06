@@ -17,7 +17,7 @@ if (empty($_SESSION['survey_admin_id'])) {
 
 $responses = DBHelper::getAllResponses();
 
-$filename = "stitchflow_survey_responses_" . date('Y-m-d_H-i') . ".csv";
+$filename = "atelierdesk_survey_responses_" . date('Y-m-d_H-i') . ".csv";
 
 header('Content-Type: text/csv; charset=utf-8');
 header('Content-Disposition: attachment; filename=' . $filename);

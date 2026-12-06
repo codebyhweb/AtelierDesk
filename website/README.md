@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/logo.png" alt="StitchFlow Logo" width="350">
+  <img src="assets/logo.png" alt="AtelierDesk Logo" width="350">
 </p>
 
-# StitchFlow
+# AtelierDesk
 > **All-in-One Studio & Apparel Business Management Platform**
 
-StitchFlow is an enterprise SaaS application designed specifically for fashion designers, tailors, boutiques, and custom apparel studios. Built on top of the high-speed, lightweight **NexaPHP** framework, StitchFlow empowers fashion businesses to seamlessly manage clients, detailed measurements, order lifecycles, inventory, financial reports, team tasks, and AI-driven business insights.
+AtelierDesk is an enterprise SaaS application designed specifically for fashion designers, tailors, boutiques, and custom apparel studios. Built on top of the high-speed, lightweight **NexaPHP** framework, AtelierDesk empowers fashion businesses to seamlessly manage clients, detailed measurements, order lifecycles, inventory, financial reports, team tasks, and AI-driven business insights.
 
 ---
 
@@ -74,8 +74,8 @@ Ensure your system meets the following requirements:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/hwebtech/stitchflow.git
-   cd StitchFlow
+   git clone https://github.com/hwebtech/atelierdesk.git
+   cd AtelierDesk
    ```
 
 2. **Install PHP dependencies:**
@@ -103,7 +103,7 @@ Ensure your system meets the following requirements:
    ```bash
    php nexa serve
    ```
-   Access the application at `http://localhost:7272` (production: `https://stitchflow.hwebtechnologies.com`).
+   Access the application at `http://localhost:7272` (production: `https://atelierdesk.hwebtechnologies.com`).
 
 ---
 
@@ -117,7 +117,7 @@ For cutover, configure the new server-side token first, deploy the updated bridg
 
 ## 💻 CLI Commands (`php nexa`)
 
-StitchFlow comes with a high-performance terminal utility for development and management:
+AtelierDesk comes with a high-performance terminal utility for development and management:
 
 ### Server & Database
 - `php nexa serve [PORT]` — Start local server (default: 7272)
@@ -140,7 +140,7 @@ StitchFlow comes with a high-performance terminal utility for development and ma
 ## 📁 Directory Structure
 
 ```
-StitchFlow/
+AtelierDesk/
 ├── app/
 │   ├── controllers/      # Marketing, Auth, App Portal, and Admin Controllers
 │   ├── models/           # User, Studio, Customer, Order, Payment, System Models

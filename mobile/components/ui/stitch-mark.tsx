@@ -3,7 +3,7 @@ import Svg, { Circle, Defs, G, Line, LinearGradient, Rect, Stop } from 'react-na
 import { Brand } from '@/constants/theme';
 
 /**
- * The StitchFlow mark — a single running stitch: a dashed line threading
+ * The AtelierDesk mark — a single running stitch: a dashed line threading
  * from a knot to a needle's eye. "The smallest unit of craft, and the
  * smallest unit of flow."
  */
@@ -56,12 +56,12 @@ export function LogoBadge({
   return (
     <Svg width={size} height={size} viewBox={`0 0 ${tile} ${tile}`}>
       <Defs>
-        <LinearGradient id="stitchflow-badge" x1="0" y1="0" x2="1" y2="1">
+        <LinearGradient id="atelierdesk-badge" x1="0" y1="0" x2="1" y2="1">
           <Stop offset="0%" stopColor={gradient[0]} />
           <Stop offset="100%" stopColor={gradient[1]} />
         </LinearGradient>
       </Defs>
-      <Rect width={tile} height={tile} rx={radiusRatio * tile} fill="url(#stitchflow-badge)" />
+      <Rect width={tile} height={tile} rx={radiusRatio * tile} fill="url(#atelierdesk-badge)" />
       <G transform={`translate(${offset},${offset}) scale(${scale})`}>
         <Line
           x1={11}

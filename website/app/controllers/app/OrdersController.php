@@ -57,7 +57,7 @@ class OrdersController extends AppBaseController
         }
 
         return $this->render('app/orders', [
-            'title' => 'Orders - StitchFlow App',
+            'title' => 'Orders - AtelierDesk App',
             'studio' => $studio,
             'orders' => $orders,
             'activeCount' => $activeCount,
@@ -74,7 +74,7 @@ class OrdersController extends AppBaseController
         $customers = $db->fetchAll("SELECT id, uuid, name FROM customers WHERE studio_id = ? ORDER BY name ASC", [$studio['id']]);
 
         return $this->render('app/order_create', [
-            'title' => 'New Order - StitchFlow App',
+            'title' => 'New Order - AtelierDesk App',
             'studio' => $studio,
             'customers' => $customers
         ]);
@@ -255,7 +255,7 @@ class OrdersController extends AppBaseController
         $barcodeUrl = 'https://barcode.tec-it.com/barcode.ashx?data=' . urlencode($order['order_number'] ?: str_pad($order['id'], 4, '0', STR_PAD_LEFT)) . '&code=Code128&translate-esc=true';
 
         return $this->render('app/order_detail', [
-            'title' => 'Order ' . ($order['order_number'] ?: '#' . $order['id']) . ' - StitchFlow',
+            'title' => 'Order ' . ($order['order_number'] ?: '#' . $order['id']) . ' - AtelierDesk',
             'studio' => $studio,
             'order' => $order,
             'customer' => $customer,

@@ -1,4 +1,4 @@
-/** Shared domain types for the StitchFlow main app (mock + API-ready). */
+/** Shared domain types for the AtelierDesk main app (mock + API-ready). */
 
 export type OrderStatus = 'Ready' | 'Sewing' | 'Overdue' | 'Cutting' | 'Fitting' | 'Cancelled';
 

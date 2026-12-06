@@ -161,7 +161,7 @@ $prefs = $studio['notification_prefs'] ?? [];
         <?php if ($tab === 'integrations'): ?>
         <!-- Integrations (Placeholder) -->
         <h3 class="font-serif text-2xl text-ink mb-4 pb-2 border-b border-paper-dark">API & Integrations</h3>
-        <p class="text-slate text-[14px] font-grotesk mb-6">Connect StitchFlow with your favorite external tools.</p>
+        <p class="text-slate text-[14px] font-grotesk mb-6">Connect AtelierDesk with your favorite external tools.</p>
         
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div class="border border-paper-dark p-6 rounded-2xl flex items-start gap-4">
@@ -190,7 +190,7 @@ $prefs = $studio['notification_prefs'] ?? [];
         <?php if ($tab === 'support'): ?>
         <!-- Support Tickets -->
         <h3 class="font-serif text-2xl text-ink mb-4 pb-2 border-b border-paper-dark">Contact Support</h3>
-        <p class="text-slate text-[14px] font-grotesk mb-6">Need help with StitchFlow? Send a message to our team.</p>
+        <p class="text-slate text-[14px] font-grotesk mb-6">Need help with AtelierDesk? Send a message to our team.</p>
         
         <form action="/app/settings/support" method="POST" class="space-y-4 max-w-2xl">
             <div>

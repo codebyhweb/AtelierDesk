@@ -234,10 +234,10 @@ $router->group(['prefix' => '/app', 'middleware' => $appAuthMiddleware], functio
 
 // Legacy / Convenience Redirects: /admin -> /manage/login
 $router->get('/admin', function() {
-    redirect(env('APP_URL', 'https://stitchflow.hwebtechnologies.com') . '/manage/login');
+    redirect(env('APP_URL', 'https://atelierdesk.hwebtechnologies.com') . '/manage/login');
 });
 $router->get('/admin/login', function() {
-    redirect(env('APP_URL', 'https://stitchflow.hwebtechnologies.com') . '/manage/login');
+    redirect(env('APP_URL', 'https://atelierdesk.hwebtechnologies.com') . '/manage/login');
 });
 $router->get('/admin/dashboard', function() {
     redirect('/manage/dashboard');
@@ -283,7 +283,7 @@ $router->group(['prefix' => '/api'], function($router) {
     // Health check
     $router->get('/health', function () {
         header('Content-Type: application/json');
-        echo json_encode(['success' => true, 'message' => 'StitchFlow API is running.']);
+        echo json_encode(['success' => true, 'message' => 'AtelierDesk API is running.']);
         exit;
     });
 

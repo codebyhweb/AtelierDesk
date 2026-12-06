@@ -50,7 +50,7 @@ class SetupController extends AppBaseController
                 'name' => $user->first_name,
                 'business_name' => $body['name'] ?? $studio['name']
             ]);
-            mailer()->sendBranded($user->email, 'Welcome to StitchFlow 🎉', 'Welcome aboard 🎉', $welcomeContent, 'Go to Dashboard', env('APP_URL', 'https://stitchflow.hwebtechnologies.com') . '/app/dashboard');
+            mailer()->sendBranded($user->email, 'Welcome to AtelierDesk 🎉', 'Welcome aboard 🎉', $welcomeContent, 'Go to Dashboard', env('APP_URL', 'https://atelierdesk.hwebtechnologies.com') . '/app/dashboard');
             
             session()->setFlash('success', 'Business setup completed successfully!');
             return redirect('/app/dashboard');
@@ -58,7 +58,7 @@ class SetupController extends AppBaseController
 
         $this->layout = 'auth'; 
         return $this->render('app/setup', [
-            'title' => 'Business Setup - StitchFlow',
+            'title' => 'Business Setup - AtelierDesk',
             'studio' => $studio,
             'countries' => app()->db->table('countries')->orderBy('name', 'ASC')->get(),
             'states' => app()->db->table('states')->orderBy('name', 'ASC')->get()

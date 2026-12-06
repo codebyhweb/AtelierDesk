@@ -14,11 +14,11 @@ FLYER_DATA = [
     ("08", "flyer-08-growing-pains", "Phase 2 — The Problem Space", "GROWING YOUR FASHION BRAND SHOULDN'T FEEL THIS CHAOTIC.", "More customers shouldn't mean more confusion.", "Dark Mode", "mode-dark"),
 
     # Phase 3
-    ("09", "flyer-09-meet-stitchflow", "Phase 3 — Introducing StitchFlow", "MEET STITCHFLOW.", "The business management platform built for modern fashion brands.", "Brand Emerald", "mode-dark"),
-    ("10", "flyer-10-what-is-stitchflow", "Phase 3 — Introducing StitchFlow", "WHAT IS STITCHFLOW?", "One place to manage your fashion operations from order to delivery.", "Light Mode", "mode-light"),
-    ("11", "flyer-11-your-fashion-business-organized", "Phase 3 — Introducing StitchFlow", "YOUR ENTIRE FASHION BUSINESS. FINALLY ORGANIZED.", "From initial measurement to final delivery.", "Dark Mode", "mode-dark"),
-    ("12", "flyer-12-designed-for-fashion", "Phase 3 — Introducing StitchFlow", "NOT GENERIC SOFTWARE. PURPOSE-BUILT FOR FASHION.", "Tailored for designers, ateliers and fashion entrepreneurs.", "Light Mode", "mode-light"),
-    ("13", "flyer-13-everything-connected", "Phase 3 — Introducing StitchFlow", "EVERYTHING CONNECTED. NOTHING FORGOTTEN.", "Clients, orders, measurements and production in one seamless workspace.", "Dark Mode", "mode-dark"),
+    ("09", "flyer-09-meet-atelierdesk", "Phase 3 — Introducing AtelierDesk", "MEET STITCHFLOW.", "The business management platform built for modern fashion brands.", "Brand Emerald", "mode-dark"),
+    ("10", "flyer-10-what-is-atelierdesk", "Phase 3 — Introducing AtelierDesk", "WHAT IS STITCHFLOW?", "One place to manage your fashion operations from order to delivery.", "Light Mode", "mode-light"),
+    ("11", "flyer-11-your-fashion-business-organized", "Phase 3 — Introducing AtelierDesk", "YOUR ENTIRE FASHION BUSINESS. FINALLY ORGANIZED.", "From initial measurement to final delivery.", "Dark Mode", "mode-dark"),
+    ("12", "flyer-12-designed-for-fashion", "Phase 3 — Introducing AtelierDesk", "NOT GENERIC SOFTWARE. PURPOSE-BUILT FOR FASHION.", "Tailored for designers, ateliers and fashion entrepreneurs.", "Light Mode", "mode-light"),
+    ("13", "flyer-13-everything-connected", "Phase 3 — Introducing AtelierDesk", "EVERYTHING CONNECTED. NOTHING FORGOTTEN.", "Clients, orders, measurements and production in one seamless workspace.", "Dark Mode", "mode-dark"),
 
     # Phase 4
     ("14", "flyer-14-your-customers-organized", "Phase 4 — Product Proof & Audience", "EVERY CUSTOMER. EVERY MEASUREMENT. SAVED.", "Say goodbye to scattered notebooks and lost WhatsApp messages.", "Light Mode", "mode-light"),
@@ -29,7 +29,7 @@ FLYER_DATA = [
     # Phase 5
     ("18", "flyer-18-almost-ready", "Phase 5 — The Countdown & Launch", "WE'RE ALMOST READY.", "The tools your fashion business has been waiting for.", "Light Mode", "mode-light"),
     ("19", "flyer-19-tomorrow-we-make-our-move", "Phase 5 — The Countdown & Launch", "TOMORROW, WE MAKE OUR MOVE.", "Tomorrow, managing your fashion business gets simpler.", "Dark Mode", "mode-dark"),
-    ("20", "flyer-20-stitchflow-officially-live", "Phase 5 — The Countdown & Launch", "STITCHFLOW IS OFFICIALLY LIVE!", "The wait is over. Experience structured fashion management.", "Brand Emerald", "mode-dark"),
+    ("20", "flyer-20-atelierdesk-officially-live", "Phase 5 — The Countdown & Launch", "STITCHFLOW IS OFFICIALLY LIVE!", "The wait is over. Experience structured fashion management.", "Brand Emerald", "mode-dark"),
 
     # Phase 6
     ("21", "flyer-21-your-business-deserves-organization", "Phase 6 — Expansion & Core Pillars", "YOUR BUSINESS DESERVES ORGANIZATION.", "Stop managing through scattered information. Bring more structure.", "Light Mode", "mode-light"),
@@ -50,9 +50,9 @@ FLYER_DATA = [
     ("34", "flyer-34-tip-04-creativity-over-admin", "Phase 7 — Educational & Growth", "FASHION BUSINESS TIP #04: MORE CREATIVITY, LESS ADMIN.", "Good systems give you room to do your best creative work.", "Dark Mode", "mode-dark"),
     ("35", "flyer-35-ready-for-the-next-level", "Phase 7 — Educational & Growth", "READY TO TAKE YOUR FASHION BUSINESS TO THE NEXT LEVEL?", "Build your business with confidence, clarity and structure.", "Light Mode", "mode-light"),
     ("36", "flyer-36-what-better-management-looks-like", "Phase 7 — Educational & Growth", "WHAT BETTER MANAGEMENT LOOKS LIKE.", "Less stress. Clearer orders. Happier customers. Better flow.", "Dark Mode", "mode-dark"),
-    ("37", "flyer-37-solo-designer-or-growing-team", "Phase 7 — Educational & Growth", "SOLO DESIGNER OR GROWING TEAM?", "StitchFlow adapts to the size and scale of your fashion business.", "Light Mode", "mode-light"),
+    ("37", "flyer-37-solo-designer-or-growing-team", "Phase 7 — Educational & Growth", "SOLO DESIGNER OR GROWING TEAM?", "AtelierDesk adapts to the size and scale of your fashion business.", "Light Mode", "mode-light"),
     ("38", "flyer-38-future-of-fashion-management", "Phase 7 — Educational & Growth", "THE FUTURE OF FASHION BUSINESS MANAGEMENT.", "Designed for the modern fashion entrepreneur.", "Dark Mode", "mode-dark"),
-    ("39", "flyer-39-have-you-discovered-stitchflow", "Phase 7 — Educational & Growth", "HAVE YOU DISCOVERED STITCHFLOW?", "Join fashion entrepreneurs bringing structure to their craft.", "Light Mode", "mode-light"),
+    ("39", "flyer-39-have-you-discovered-atelierdesk", "Phase 7 — Educational & Growth", "HAVE YOU DISCOVERED STITCHFLOW?", "Join fashion entrepreneurs bringing structure to their craft.", "Light Mode", "mode-light"),
     ("40", "flyer-40-your-business-your-next-chapter", "Phase 7 — Educational & Growth", "YOUR BUSINESS. YOUR PASSION. YOUR NEXT CHAPTER.", "Run your fashion business with clarity, structure and confidence.", "Brand Emerald", "mode-dark"),
 ]
 
@@ -68,7 +68,7 @@ html = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>StitchFlow — 40 Official Social Media Campaign Flyers (PNG & CorelDraw SVG)</title>
+  <title>AtelierDesk — 40 Official Social Media Campaign Flyers (PNG & CorelDraw SVG)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
@@ -287,14 +287,14 @@ html = '''<!DOCTYPE html>
         </svg>
       </div>
       <div>
-        <h1>StitchFlow Official Campaign</h1>
+        <h1>AtelierDesk Official Campaign</h1>
         <div class="subtitle">Complete 40-Flyer Social Media Suite &bull; Instagram 4:5 (1080 &times; 1350 px) &bull; PNG + CorelDraw Vector SVG</div>
       </div>
     </div>
     <div class="stats-row">
       <span class="tag">40 Flyers Delivered</span>
       <span class="tag tag-alt">CorelDraw SVG Ready</span>
-      <span class="tag">@stitchflowapp</span>
+      <span class="tag">@atelierdeskapp</span>
     </div>
   </header>
 '''

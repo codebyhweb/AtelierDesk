@@ -1,6 +1,6 @@
-# Standalone StitchFlow Survey Module
+# Standalone AtelierDesk Survey Module
 
-A completely independent, standalone survey and product feedback system for StitchFlow.
+A completely independent, standalone survey and product feedback system for AtelierDesk.
 
 ---
 
@@ -40,7 +40,7 @@ survey/
 
 1. **Section 1: About Your Business** (Name, Country, Staff Count, Business Category)
 2. **Section 2: Current Workflow** (Order management tools, Biggest challenge, Time-consuming tasks, Measurement loss history, Delivery tracking history, Payment methods)
-3. **Section 3: Feature Validation & Ratings** (StitchFlow feature showcase, 1–5 star ratings across 8 core modules, Exciting / Unnecessary / Missing features)
+3. **Section 3: Feature Validation & Ratings** (AtelierDesk feature showcase, 1–5 star ratings across 8 core modules, Exciting / Unnecessary / Missing features)
 4. **Section 4: Ease of Use & Design** (App UX ratings, Confusing screens, Difficult elements)
 5. **Section 5: Willingness to Use** (Adoption likelihood, Reasons if no, Switch triggers)
 6. **Section 6: Pricing Validation** (Reasonable monthly price band selection, Value justification)

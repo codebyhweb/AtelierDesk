@@ -52,7 +52,7 @@ class TasksController extends AppBaseController
         $orders = $db->fetchAll("SELECT id, order_number, garment_type FROM orders WHERE studio_id = ? AND status != 'completed' AND status != 'delivered'", [$studio['id']]);
 
         return $this->render('app/tasks', [
-            'title' => 'Tasks - StitchFlow',
+            'title' => 'Tasks - AtelierDesk',
             'studio' => $studio,
             'pending' => $pending,
             'in_progress' => $in_progress,

@@ -105,7 +105,7 @@ $whatsappNum = !empty($st['whatsapp_number']) ? preg_replace('/[^0-9]/', '', $st
       <button type="submit" style="background:var(--ac); color:var(--aci); border-radius:var(--r); padding:16px; font-size:14px; font-weight:600; text-align:center; cursor:pointer; border:none;">
         Pay <span id="submitTotalLabel">₦0</span>
       </button>
-      <div style="font-size:12px; color:var(--mu); text-align:center;">Secured by Paystack · Powered by StitchFlow</div>
+      <div style="font-size:12px; color:var(--mu); text-align:center;">Secured by Paystack · Powered by AtelierDesk</div>
     </form>
 
     <!-- Right: Order Summary (Sticky on Desktop) -->

@@ -131,7 +131,7 @@ class CalendarController extends AppBaseController
         }
 
         return $this->render('app/calendar', [
-            'title' => 'Calendar - StitchFlow',
+            'title' => 'Calendar - AtelierDesk',
             'studio' => $studio,
             'staffMembers' => $staffMembers,
             'days' => $days,

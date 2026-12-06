@@ -55,7 +55,7 @@ export default function LoginScreen() {
       toast.info('Enable biometric login in Settings → Login settings.');
       return;
     }
-    const ok = await authenticateBiometric('Sign in to StitchFlow');
+    const ok = await authenticateBiometric('Sign in to AtelierDesk');
     if (!ok) return;
     const restored = await restore();
     if (restored) {

@@ -3,7 +3,7 @@
 use core\Application;
 
 /**
- * Migration for StitchFlow Storefront Feature
+ * Migration for AtelierDesk Storefront Feature
  * Creates tables for store settings, categories, products, orders, and order items.
  */
 class m20261123_180000_storefront

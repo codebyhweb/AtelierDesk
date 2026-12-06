@@ -20,7 +20,7 @@ class m20260723_240088_update_admins_to_email
         )");
 
         $password = password_hash('123456789', PASSWORD_DEFAULT);
-        $db->pdo->exec("INSERT INTO admins (email, password) VALUES ('stitchflow@hwebtechnologies.com', '$password')");
+        $db->pdo->exec("INSERT INTO admins (email, password) VALUES ('atelierdesk@hwebtechnologies.com', '$password')");
     }
 
     public function down()

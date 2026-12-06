@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""StitchFlow Creative Engine — Core Design System & Layout Utilities
+"""AtelierDesk Creative Engine — Core Design System & Layout Utilities
 Guarantees:
 - Bold, thick font weights (no thin/light fonts)
 - Minimum readable font sizes on 1080x1350 canvas (nothing below 22px)
@@ -22,7 +22,7 @@ WIDTH, HEIGHT = 1080, 1350
 MARGIN_X = 80
 MAX_CONTENT_W = WIDTH - (MARGIN_X * 2)  # 920px max content width
 
-# Official StitchFlow Brand Palette
+# Official AtelierDesk Brand Palette
 PAPER = (252, 250, 246)         # #FCFAF6 - Warm atelier paper
 WHITE = (255, 255, 255)
 INK = (20, 18, 26)              # #14121A - Deep studio ink black
@@ -100,7 +100,7 @@ def draw_wrapped_text(
 
 
 def draw_logo(img: Image.Image, x: int, y: int, size: int = 58, text_color=INK) -> None:
-    """Official StitchFlow Logo lockup (squircle badge + running stitch mark + wordmark)."""
+    """Official AtelierDesk Logo lockup (squircle badge + running stitch mark + wordmark)."""
     badge = Image.new("RGBA", (size, size), (0, 0, 0, 0))
     yy, xx = np.mgrid[0:size, 0:size]
     t = (xx / (size - 1) + yy / (size - 1)) / 2.0
@@ -139,7 +139,7 @@ def draw_logo(img: Image.Image, x: int, y: int, size: int = 58, text_color=INK) 
     
     img.paste(badge, (x, y), badge)
     draw = ImageDraw.Draw(img)
-    draw.text((x + size + 16, y + (size - 36) // 2), "StitchFlow", font=get_font("SpaceGrotesk-Bold.ttf", 34, weight=700), fill=text_color)
+    draw.text((x + size + 16, y + (size - 36) // 2), "AtelierDesk", font=get_font("SpaceGrotesk-Bold.ttf", 34, weight=700), fill=text_color)
 
 
 def draw_smooth_ribbon(canvas: Image.Image, pts: List[Tuple[float, float]], r_main: int = 56, r_inner: int = 28):
@@ -187,7 +187,7 @@ def draw_agency_footer(canvas: Image.Image, draw: ImageDraw.Draw, is_dark: bool,
     pill_fg = MINT if is_dark else IRIS
     
     draw.rounded_rectangle([hx, hy, hx + hw, hy + hh], radius=23, fill=pill_bg, outline=pill_border, width=2)
-    draw.text((hx + 18, hy + 10), "@stitchflowapp", font=get_font("SpaceGrotesk-Bold.ttf", 20, weight=700), fill=pill_fg)
+    draw.text((hx + 18, hy + 10), "@atelierdeskapp", font=get_font("SpaceGrotesk-Bold.ttf", 20, weight=700), fill=pill_fg)
     
     # Minimal arrow
     arrow_color = WHITE if is_dark else INK

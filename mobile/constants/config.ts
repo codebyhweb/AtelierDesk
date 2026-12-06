@@ -1,7 +1,7 @@
 import Constants from 'expo-constants';
 
 /**
- * StitchFlow app configuration.
+ * AtelierDesk app configuration.
  *
  * The backend lives in the `website/` folder (NexaPHP). The API is served
  * from the PHP dev server on port 7272 by default (see `website/config.php`
@@ -27,7 +27,7 @@ function resolveDevHost(): string | null {
  *   1. `EXPO_PUBLIC_API_URL` env var (inlined at build time)
  *   2. `app.json` → `expo.extra.apiUrl`
  *   3. Dev host derived from Expo (works on device/emulator)
- *   4. Fallback: `https://stitchflow.hwebtechnologies.com`
+ *   4. Fallback: `https://atelierdesk.hwebtechnologies.com`
  */
 function resolveApiUrl(): string {
   const fromEnv = process.env.EXPO_PUBLIC_API_URL;
@@ -39,10 +39,10 @@ function resolveApiUrl(): string {
   const host = resolveDevHost();
   if (host) return `http://${host}:${DEFAULT_API_PORT}`;
 
-  return 'https://stitchflow.hwebtechnologies.com';
+  return 'https://atelierdesk.hwebtechnologies.com';
 }
 
 export const API_BASE_URL = resolveApiUrl();
 
-export const APP_NAME = 'StitchFlow';
+export const APP_NAME = 'AtelierDesk';
 export const API_PORT = DEFAULT_API_PORT;

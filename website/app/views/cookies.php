@@ -5,7 +5,7 @@
   </div>
 
   <article class="prose prose-slate prose-lg max-w-none font-grotesk text-ink leading-relaxed">
-    <p>This Cookie Policy explains how StitchFlow Inc. ("<strong>we</strong>", "<strong>us</strong>", or "<strong>our</strong>") uses cookies and similar tracking technologies when you visit our website or use our web application (the "<strong>Service</strong>"). This policy should be read in conjunction with our Privacy Policy.</p>
+    <p>This Cookie Policy explains how AtelierDesk Inc. ("<strong>we</strong>", "<strong>us</strong>", or "<strong>our</strong>") uses cookies and similar tracking technologies when you visit our website or use our web application (the "<strong>Service</strong>"). This policy should be read in conjunction with our Privacy Policy.</p>
     
     <h2 class="font-serif text-2xl mt-8 mb-4">1. What Are Cookies?</h2>
     <p>Cookies are small text files containing small amounts of data which are downloaded to your personal computer, mobile device, or other equipment when you visit a website. Cookies are widely used to make websites work, or work more efficiently, as well as to provide reporting information and assist with service personalization.</p>
@@ -24,9 +24,9 @@
 
     <h2 class="font-serif text-2xl mt-8 mb-4">4. How to Manage and Control Cookies</h2>
     <p>You have the right to decide whether to accept or reject non-essential cookies. You can exercise your cookie rights by setting your preferences in our Cookie Consent Banner upon your first visit.</p>
-    <p>Furthermore, most web browsers allow you to control cookies through their settings preferences. You can configure your browser to refuse all cookies or to indicate when a cookie is being sent. However, please be aware that if you disable strictly necessary cookies, some functional aspects of the StitchFlow platform (such as logging in or maintaining a session) will be rendered inoperable.</p>
+    <p>Furthermore, most web browsers allow you to control cookies through their settings preferences. You can configure your browser to refuse all cookies or to indicate when a cookie is being sent. However, please be aware that if you disable strictly necessary cookies, some functional aspects of the AtelierDesk platform (such as logging in or maintaining a session) will be rendered inoperable.</p>
 
     <h2 class="font-serif text-2xl mt-8 mb-4">5. Contact Information</h2>
-    <p>If you have any questions or require further clarification regarding our use of cookies or other tracking technologies, please contact us at <strong>stitchflow@hwebtechnologies.com</strong>.</p>
+    <p>If you have any questions or require further clarification regarding our use of cookies or other tracking technologies, please contact us at <strong>atelierdesk@hwebtechnologies.com</strong>.</p>
   </article>
 </main>

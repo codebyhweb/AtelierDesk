@@ -16,7 +16,7 @@ class SettingsController extends AppBaseController
         $studio['notification_prefs'] = json_decode($studio['notification_prefs'] ?? '{}', true);
 
         return $this->render('app/settings/index', [
-            'title' => 'Settings - StitchFlow',
+            'title' => 'Settings - AtelierDesk',
             'studio' => $studio,
             'tab' => $_GET['tab'] ?? 'business'
         ]);

@@ -85,7 +85,7 @@ class DBHelper
         if ($count === 0) {
             $hash = password_hash('123456789', PASSWORD_BCRYPT);
             $seed = $pdo->prepare("INSERT INTO survey_admins (username, email, password_hash) VALUES (?, ?, ?)");
-            $seed->execute(['admin', 'stitchflow@hwebtechnologies.com', $hash]);
+            $seed->execute(['admin', 'atelierdesk@hwebtechnologies.com', $hash]);
         }
     }
 

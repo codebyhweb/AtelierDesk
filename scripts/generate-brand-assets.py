@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate StitchFlow brand assets (mobile app icons + website favicons)
+"""Generate AtelierDesk brand assets (mobile app icons + website favicons)
 from the stitch mark used in the mobile app (components/ui/stitch-mark.tsx).
 
 Palette / geometry are taken directly from the app's design system:
@@ -114,7 +114,7 @@ def save_png(img: Image.Image, path: str, rgb: bool = False) -> None:
 def main() -> None:
     os.makedirs(MOBILE_ASSETS, exist_ok=True)
     os.makedirs(SITE_ASSETS, exist_ok=True)
-    print("StitchFlow brand asset generation")
+    print("AtelierDesk brand asset generation")
     print("=" * 46)
 
     # ---- Mobile app icons (Expo) ----

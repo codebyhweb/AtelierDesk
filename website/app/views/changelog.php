@@ -1,7 +1,7 @@
 <main class="max-w-[800px] mx-auto py-[clamp(40px,7vw,90px)] px-[clamp(20px,5vw,48px)] min-h-[60vh]">
   <div class="mb-16">
     <span class="font-grotesk text-xs tracking-[0.18em] uppercase text-iris">Changelog</span>
-    <h1 class="font-serif font-normal text-[clamp(40px,5vw,60px)] mt-4 leading-tight tracking-tight">What's new in StitchFlow</h1>
+    <h1 class="font-serif font-normal text-[clamp(40px,5vw,60px)] mt-4 leading-tight tracking-tight">What's new in AtelierDesk</h1>
     <p class="mt-6 text-lg text-slate leading-relaxed">We push updates every week to make running your studio easier.</p>
   </div>
 
@@ -16,7 +16,7 @@
         <div>
           <span class="inline-block bg-iris-light text-iris text-[10px] py-1 px-3 rounded-full uppercase font-bold tracking-wider mb-4">Feature</span>
           <h2 class="font-grotesk font-semibold text-2xl text-ink mb-4">Partial Payments & Deposits</h2>
-          <p class="text-slate leading-relaxed mb-4">You can now split invoices. When a client pays a 50% deposit for their Aso-ebi, you can log it, issue a partial receipt, and StitchFlow will automatically track the outstanding balance.</p>
+          <p class="text-slate leading-relaxed mb-4">You can now split invoices. When a client pays a 50% deposit for their Aso-ebi, you can log it, issue a partial receipt, and AtelierDesk will automatically track the outstanding balance.</p>
           <div class="bg-paper border border-paper-dark rounded-xl p-6 flex items-center justify-center text-slate">
             [ Screenshot Placeholder ]
           </div>

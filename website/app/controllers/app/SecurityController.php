@@ -18,7 +18,7 @@ class SecurityController extends AppBaseController
         $activityLogs = $db->fetchAll("SELECT a.*, u.first_name, u.last_name FROM activity_logs a JOIN users u ON a.user_id = u.id WHERE a.studio_id = {$studio['id']} ORDER BY a.created_at DESC LIMIT 15");
 
         return $this->render('app/settings/security', [
-            'title' => 'Security Settings - StitchFlow',
+            'title' => 'Security Settings - AtelierDesk',
             'studio' => $studio,
             'user' => $user,
             'loginHistory' => $loginHistory,

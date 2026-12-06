@@ -15,7 +15,7 @@ html = [
     ".name { margin: 10px 0 2px; font-size: 13px; font-weight: 600; }",
     ".size { font-size: 11px; color: #6B6672; }",
     "</style></head><body>",
-    "<h2>StitchFlow Stock Image Library (Top Candidates by Resolution)</h2>",
+    "<h2>AtelierDesk Stock Image Library (Top Candidates by Resolution)</h2>",
     "<div class='grid'>"
 ]
 

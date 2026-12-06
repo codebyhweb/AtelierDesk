@@ -2,7 +2,7 @@
   <div class="text-center max-w-[640px] mx-auto mb-16">
     <span class="font-grotesk text-xs tracking-[0.18em] uppercase text-iris">Integrations</span>
     <h1 class="font-serif font-normal text-[clamp(40px,5vw,60px)] mt-4 leading-tight tracking-tight">Connect with the tools you already use.</h1>
-    <p class="mt-6 text-lg text-slate leading-relaxed">StitchFlow plays nicely with your favorite apps, making your fashion business even more powerful.</p>
+    <p class="mt-6 text-lg text-slate leading-relaxed">AtelierDesk plays nicely with your favorite apps, making your fashion business even more powerful.</p>
   </div>
   
   <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -18,7 +18,7 @@
     <div class="bg-white border border-paper-dark rounded-[24px] p-8 hover:shadow-lg transition-shadow">
       <div class="w-14 h-14 bg-[#092E20]/10 text-[#0BA4DB] rounded-2xl flex items-center justify-center mb-6 text-2xl font-bold font-grotesk">P</div>
       <h3 class="font-grotesk font-semibold text-xl mb-2 text-ink">Paystack</h3>
-      <p class="text-slate text-sm mb-6 leading-relaxed">Accept card payments and bank transfers online. Payments are automatically marked as paid in StitchFlow.</p>
+      <p class="text-slate text-sm mb-6 leading-relaxed">Accept card payments and bank transfers online. Payments are automatically marked as paid in AtelierDesk.</p>
       <a href="#" class="font-grotesk font-semibold text-iris text-sm">Learn more &rarr;</a>
     </div>
 

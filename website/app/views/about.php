@@ -2,7 +2,7 @@
   <div class="text-center mb-16">
     <span class="font-grotesk text-xs tracking-[0.18em] uppercase text-iris">Our Story</span>
     <h1 class="font-serif font-normal text-[clamp(40px,5vw,60px)] mt-4 leading-tight tracking-tight">Built by designers, for designers.</h1>
-    <p class="mt-6 text-lg text-slate leading-relaxed max-w-[640px] mx-auto">We started StitchFlow because we were tired of losing customer measurements in physical notebooks and chasing down payments on WhatsApp.</p>
+    <p class="mt-6 text-lg text-slate leading-relaxed max-w-[640px] mx-auto">We started AtelierDesk because we were tired of losing customer measurements in physical notebooks and chasing down payments on WhatsApp.</p>
   </div>
 
   <div class="prose prose-lg prose-slate max-w-none font-grotesk text-ink leading-relaxed">
@@ -16,8 +16,8 @@
         <p>In 2024, our founder was running a bespoke tailoring shop in Surulere. Despite making beautiful garments, the back-office was a nightmare. A lost notebook meant 50 customers had to be re-measured. A missed WhatsApp message meant a ruined Aso-ebi delivery.</p>
       </div>
       <div>
-        <h2 class="font-serif text-3xl mb-4">The solution is StitchFlow.</h2>
-        <p>We built StitchFlow to be the calm center of your fashion business. By digitizing measurements, orders, and payments, we give you the peace of mind to focus on what you actually love doing: designing and creating beautiful clothes.</p>
+        <h2 class="font-serif text-3xl mb-4">The solution is AtelierDesk.</h2>
+        <p>We built AtelierDesk to be the calm center of your fashion business. By digitizing measurements, orders, and payments, we give you the peace of mind to focus on what you actually love doing: designing and creating beautiful clothes.</p>
       </div>
     </div>
   </div>

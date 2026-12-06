@@ -133,7 +133,7 @@ class NotificationsController extends ApiController
             $studioId,
             'order_created',
             'Test notification',
-            'This is a test alert from StitchFlow. You’re all set!',
+            'This is a test alert from AtelierDesk. You’re all set!',
             []
         );
 

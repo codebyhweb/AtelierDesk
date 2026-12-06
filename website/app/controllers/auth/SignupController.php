@@ -61,6 +61,6 @@ class SignupController extends Controller
             return redirect('/auth/verify');
         }
         $ref = request()->getBody()['ref'] ?? '';
-        return $this->render('auth/signup', ['title' => 'Sign Up - StitchFlow', 'ref' => $ref]);
+        return $this->render('auth/signup', ['title' => 'Sign Up - AtelierDesk', 'ref' => $ref]);
     }
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""StitchFlow Official Social Media Campaign — 20 Complete Flyers (PNG + SVG for CorelDraw)
+"""AtelierDesk Official Social Media Campaign — 20 Complete Flyers (PNG + SVG for CorelDraw)
 Canvas: 1080 x 1350 pixels (Instagram portrait 4:5)
 
 Core Creative & Technical Requirements:
@@ -14,7 +14,7 @@ Core Creative & Technical Requirements:
   * Ultra-sharp 8k studio-generated portraits & atelier photography.
   * Alternating clean Paper Light Mode (#FCFAF6) and Deep Ink Dark Mode (#14121A).
   * Clean Category Pill at top (no pre-launch clutter).
-  * Clean footer: Logo badge + wordmark left, clean @stitchflowapp pill right (ZERO black arrows).
+  * Clean footer: Logo badge + wordmark left, clean @atelierdeskapp pill right (ZERO black arrows).
 """
 
 import base64
@@ -37,7 +37,7 @@ WIDTH, HEIGHT = 1080, 1350
 MARGIN_X = 84
 CONTENT_W = WIDTH - (MARGIN_X * 2)  # 912px
 
-# Brand Palette (StitchFlow Official Guidelines)
+# Brand Palette (AtelierDesk Official Guidelines)
 PAPER = (252, 250, 246)         # #FCFAF6 - Clean warm atelier paper
 WHITE = (255, 255, 255)
 INK = (20, 18, 26)              # #14121A - Deep studio ink black
@@ -144,9 +144,9 @@ class SVGBuilder:
         self.add_rect(0, 0, width, height, fill=bg_color)
 
     def _init_defs(self):
-        # StitchFlow gradient def
+        # AtelierDesk gradient def
         grad = f"""
-        <linearGradient id="stitchflowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <linearGradient id="atelierdeskGrad" x1="0%" y1="0%" x2="100%" y2="100%">
             <stop offset="0%" stop-color="{HEX_IRIS}"/>
             <stop offset="100%" stop-color="{HEX_IRIS_DEEP}"/>
         </linearGradient>
@@ -208,7 +208,7 @@ class SVGBuilder:
     def add_logo(self, x: float, y: float, size: float = 54, text_color: str = HEX_INK):
         # Logo badge
         rx = size * 0.28
-        self.add_rect(x, y, size, size, rx=rx, ry=rx, fill="url(#stitchflowGrad)")
+        self.add_rect(x, y, size, size, rx=rx, ry=rx, fill="url(#atelierdeskGrad)")
         # Diagonal running stitch inside badge
         s = (0.62 * size) / 32.8
         cx, cy = x + size / 2.0, y + size / 2.0
@@ -229,7 +229,7 @@ class SVGBuilder:
         self.add_circle(p1[0], p1[1], 2.8 * s, fill=HEX_WHITE)
         self.add_circle(p2[0], p2[1], 3.6 * s, fill=HEX_WHITE)
         # Wordmark
-        self.add_text("StitchFlow", x + size + 16, y + (size - 34) // 2, font_size=32, font_weight="700", fill=text_color)
+        self.add_text("AtelierDesk", x + size + 16, y + (size - 34) // 2, font_size=32, font_weight="700", fill=text_color)
 
     def add_check_disc(self, cx: float, cy: float, r: float = 14, bg: str = HEX_IRIS, check_color: str = HEX_WHITE):
         self.add_circle(cx, cy, r, fill=bg)
@@ -321,7 +321,7 @@ def draw_logo(img: Image.Image, x: int, y: int, size: int = 54, text_color=INK) 
     
     img.paste(badge, (x, y), badge)
     draw = ImageDraw.Draw(img)
-    draw.text((x + size + 16, y + (size - 34) // 2), "StitchFlow", font=get_font("SpaceGrotesk-Bold.ttf", 32, weight=700), fill=text_color)
+    draw.text((x + size + 16, y + (size - 34) // 2), "AtelierDesk", font=get_font("SpaceGrotesk-Bold.ttf", 32, weight=700), fill=text_color)
 
 
 def draw_header(img: Image.Image, svg: SVGBuilder, is_dark: bool = False, pill_text: str = "FASHION OS"):
@@ -351,7 +351,7 @@ def draw_header(img: Image.Image, svg: SVGBuilder, is_dark: bool = False, pill_t
     svg.add_text(pill_text, MARGIN_X + 38, py + 12, font_size=17, font_weight="700", fill=hex_dot)
 
 
-def draw_footer(img: Image.Image, svg: SVGBuilder, is_dark: bool = False, left_text: str = "", right_pill: str = "@stitchflowapp"):
+def draw_footer(img: Image.Image, svg: SVGBuilder, is_dark: bool = False, left_text: str = "", right_pill: str = "@atelierdeskapp"):
     draw = ImageDraw.Draw(img)
     border_col = BORDER_DARK if is_dark else BORDER_LIGHT
     hex_border = HEX_BORDER_DARK if is_dark else HEX_BORDER_LIGHT
@@ -888,17 +888,17 @@ def make_flyer_08():
         
     sup_y = chart_y + 550
     draw.text((MARGIN_X, sup_y), "Your business needs systems that grow with it.", font=get_font("SpaceGrotesk-Bold.ttf", 30, weight=700), fill=INK)
-    draw.text((MARGIN_X, sup_y + 44), "Scale with structure and clarity with StitchFlow.", font=get_font("SpaceGrotesk-Regular.ttf", 24, weight=500), fill=SLATE_LIGHT)
+    draw.text((MARGIN_X, sup_y + 44), "Scale with structure and clarity with AtelierDesk.", font=get_font("SpaceGrotesk-Regular.ttf", 24, weight=500), fill=SLATE_LIGHT)
     
     svg.add_text("Your business needs systems that grow with it.", MARGIN_X, sup_y, font_size=30, font_weight="700", fill=HEX_INK)
-    svg.add_text("Scale with structure and clarity with StitchFlow.", MARGIN_X, sup_y + 44, font_size=24, font_weight="500", fill=HEX_SLATE_LIGHT)
+    svg.add_text("Scale with structure and clarity with AtelierDesk.", MARGIN_X, sup_y + 44, font_size=24, font_weight="500", fill=HEX_SLATE_LIGHT)
     
     draw_footer(canvas, svg, is_dark=False)
     save_dual(canvas, svg, "flyer-08-growing-pains")
 
 
 def make_flyer_09():
-    # Flyer 09: Meet StitchFlow (Dark Mode, Major Reveal)
+    # Flyer 09: Meet AtelierDesk (Dark Mode, Major Reveal)
     canvas = Image.new("RGBA", (WIDTH, HEIGHT), INK)
     svg = SVGBuilder(WIDTH, HEIGHT, HEX_INK)
     draw_header(canvas, svg, is_dark=True, pill_text="OFFICIAL REVEAL")
@@ -906,12 +906,12 @@ def make_flyer_09():
     
     top_y = 190
     draw.text((MARGIN_X, top_y), "Meet", font=get_font("SpaceGrotesk-Bold.ttf", 84, weight=700), fill=PAPER)
-    draw.text((MARGIN_X + 220, top_y - 6), "StitchFlow.", font=get_font("InstrumentSerif-Italic.ttf", 108), fill=MINT)
+    draw.text((MARGIN_X + 220, top_y - 6), "AtelierDesk.", font=get_font("InstrumentSerif-Italic.ttf", 108), fill=MINT)
     draw_wrapped_text(draw, "The platform designed to help fashion businesses manage their operations in one organized place.",
                       get_font("SpaceGrotesk-Bold.ttf", 32, weight=700), PAPER, MARGIN_X, top_y + 104, max_width=CONTENT_W, line_spacing=10)
     
     svg.add_text("Meet", MARGIN_X, top_y, font_size=84, font_weight="700", fill=HEX_PAPER)
-    svg.add_text("StitchFlow.", MARGIN_X + 220, top_y - 6, font_family="'Instrument Serif', serif", font_size=108, font_style="italic", fill=HEX_MINT)
+    svg.add_text("AtelierDesk.", MARGIN_X + 220, top_y - 6, font_family="'Instrument Serif', serif", font_size=108, font_style="italic", fill=HEX_MINT)
     svg.add_wrapped_text("The platform designed to help fashion businesses manage their operations in one organized place.",
                          MARGIN_X, top_y + 104, CONTENT_W, font_size=32, font_weight="700", fill=HEX_PAPER, line_spacing=10)
     
@@ -933,11 +933,11 @@ def make_flyer_09():
                          MARGIN_X + 36, bot_y + 70, CONTENT_W - 72, font_size=26, font_weight="700", fill=HEX_PAPER, line_spacing=8)
     
     draw_footer(canvas, svg, is_dark=True, left_text="Follow our journey as we launch.")
-    save_dual(canvas, svg, "flyer-09-meet-stitchflow")
+    save_dual(canvas, svg, "flyer-09-meet-atelierdesk")
 
 
 def make_flyer_10():
-    # Flyer 10: What is StitchFlow? (Light Mode)
+    # Flyer 10: What is AtelierDesk? (Light Mode)
     canvas = Image.new("RGBA", (WIDTH, HEIGHT), PAPER)
     svg = SVGBuilder(WIDTH, HEIGHT, HEX_PAPER)
     draw_header(canvas, svg, is_dark=False, pill_text="PLATFORM OVERVIEW")
@@ -945,20 +945,20 @@ def make_flyer_10():
     
     top_y = 190
     draw.text((MARGIN_X, top_y), "So, what is", font=get_font("SpaceGrotesk-Bold.ttf", 74, weight=700), fill=INK)
-    draw.text((MARGIN_X + 440, top_y - 6), "StitchFlow?", font=get_font("InstrumentSerif-Italic.ttf", 98), fill=IRIS)
+    draw.text((MARGIN_X + 440, top_y - 6), "AtelierDesk?", font=get_font("InstrumentSerif-Italic.ttf", 98), fill=IRIS)
     draw.rounded_rectangle([MARGIN_X, top_y + 100, MARGIN_X + 90, top_y + 106], radius=3, fill=TERRACOTTA)
     
     svg.add_text("So, what is", MARGIN_X, top_y, font_size=74, font_weight="700", fill=HEX_INK)
-    svg.add_text("StitchFlow?", MARGIN_X + 440, top_y - 6, font_family="'Instrument Serif', serif", font_size=98, font_style="italic", fill=HEX_IRIS)
+    svg.add_text("AtelierDesk?", MARGIN_X + 440, top_y - 6, font_family="'Instrument Serif', serif", font_size=98, font_style="italic", fill=HEX_IRIS)
     svg.add_rect(MARGIN_X, top_y + 100, 90, 6, rx=3, ry=3, fill=HEX_TERRACOTTA)
     
     def_y = top_y + 130
     draw.rounded_rectangle([MARGIN_X, def_y, MARGIN_X + CONTENT_W, def_y + 140], radius=20, fill=WHITE, outline=BORDER_LIGHT, width=2)
-    draw_wrapped_text(draw, "StitchFlow is a fashion business management platform built to help you organize the important parts of running your fashion business.",
+    draw_wrapped_text(draw, "AtelierDesk is a fashion business management platform built to help you organize the important parts of running your fashion business.",
                       get_font("SpaceGrotesk-Bold.ttf", 28, weight=700), INK, MARGIN_X + 36, def_y + 30, max_width=CONTENT_W - 72, line_spacing=8)
     
     svg.add_rect(MARGIN_X, def_y, CONTENT_W, 140, rx=20, ry=20, fill=HEX_WHITE, stroke=HEX_BORDER_LIGHT, stroke_width=2)
-    svg.add_wrapped_text("StitchFlow is a fashion business management platform built to help you organize the important parts of running your fashion business.",
+    svg.add_wrapped_text("AtelierDesk is a fashion business management platform built to help you organize the important parts of running your fashion business.",
                          MARGIN_X + 36, def_y + 30, CONTENT_W - 72, font_size=28, font_weight="700", fill=HEX_INK, line_spacing=8)
     
     features = [
@@ -982,7 +982,7 @@ def make_flyer_10():
         svg.add_text(sub, MARGIN_X + 96, fy + 60, font_size=18, font_weight="500", fill=HEX_SLATE_LIGHT)
         
     draw_footer(canvas, svg, is_dark=False, left_text="One platform. A more organized business.")
-    save_dual(canvas, svg, "flyer-10-what-is-stitchflow")
+    save_dual(canvas, svg, "flyer-10-what-is-atelierdesk")
 
 
 def make_flyer_11():
@@ -1043,7 +1043,7 @@ def make_flyer_11():
     svg.add_wrapped_text("Bring important business activities together instead of managing everything separately.",
                          MARGIN_X, bot_y, CONTENT_W, font_size=26, font_weight="700", fill=HEX_PAPER, line_spacing=8)
     
-    draw_footer(canvas, svg, is_dark=True, left_text="Discover StitchFlow.")
+    draw_footer(canvas, svg, is_dark=True, left_text="Discover AtelierDesk.")
     save_dual(canvas, svg, "flyer-11-your-fashion-business-organized")
 
 
@@ -1331,9 +1331,9 @@ def make_flyer_17():
         svg.add_text(q, col_x + 16, card_y + 400, font_size=20, font_weight="700", fill=HEX_PAPER)
         
     bot_y = card_y + card_h + 30
-    draw_wrapped_text(draw, "StitchFlow is designed for fashion businesses at different stages.",
+    draw_wrapped_text(draw, "AtelierDesk is designed for fashion businesses at different stages.",
                       get_font("SpaceGrotesk-Bold.ttf", 26, weight=700), PAPER, MARGIN_X, bot_y, max_width=CONTENT_W, line_spacing=8)
-    svg.add_wrapped_text("StitchFlow is designed for fashion businesses at different stages.",
+    svg.add_wrapped_text("AtelierDesk is designed for fashion businesses at different stages.",
                          MARGIN_X, bot_y, CONTENT_W, font_size=26, font_weight="700", fill=HEX_PAPER, line_spacing=8)
     
     draw_footer(canvas, svg, is_dark=True)
@@ -1422,7 +1422,7 @@ def make_flyer_19():
 
 
 def make_flyer_20():
-    # Flyer 20: StitchFlow is officially live! (Grand Launch Day)
+    # Flyer 20: AtelierDesk is officially live! (Grand Launch Day)
     canvas = Image.new("RGBA", (WIDTH, HEIGHT), IRIS_DEEP)
     yy, xx = np.mgrid[0:HEIGHT, 0:WIDTH]
     cx, cy = WIDTH // 2, HEIGHT * 0.45
@@ -1439,12 +1439,12 @@ def make_flyer_20():
     draw = ImageDraw.Draw(canvas)
     
     top_y = 210
-    draw.text((MARGIN_X, top_y), "StitchFlow is", font=get_font("SpaceGrotesk-Bold.ttf", 74, weight=700), fill=WHITE)
+    draw.text((MARGIN_X, top_y), "AtelierDesk is", font=get_font("SpaceGrotesk-Bold.ttf", 74, weight=700), fill=WHITE)
     draw.text((MARGIN_X, top_y + 88), "officially", font=get_font("InstrumentSerif-Italic.ttf", 102), fill=MINT)
     draw.text((MARGIN_X + 380, top_y + 94), "live!", font=get_font("SpaceGrotesk-Bold.ttf", 74, weight=700), fill=WHITE)
     draw.rounded_rectangle([MARGIN_X, top_y + 200, MARGIN_X + 110, top_y + 206], radius=3, fill=TERRACOTTA)
     
-    svg.add_text("StitchFlow is", MARGIN_X, top_y, font_size=74, font_weight="700", fill=HEX_WHITE)
+    svg.add_text("AtelierDesk is", MARGIN_X, top_y, font_size=74, font_weight="700", fill=HEX_WHITE)
     svg.add_text("officially", MARGIN_X, top_y + 88, font_family="'Instrument Serif', serif", font_size=102, font_style="italic", fill=HEX_MINT)
     svg.add_text("live!", MARGIN_X + 380, top_y + 94, font_size=74, font_weight="700", fill=HEX_WHITE)
     svg.add_rect(MARGIN_X, top_y + 200, 110, 6, rx=3, ry=3, fill=HEX_TERRACOTTA)
@@ -1481,12 +1481,12 @@ def make_flyer_20():
     btn_x = MARGIN_X + 44
     btn_y = card_y + card_h - 110
     draw.rounded_rectangle([btn_x, btn_y, btn_x + btn_w, btn_y + btn_h], radius=20, fill=IRIS)
-    draw.text((btn_x + 36, btn_y + 24), "GET STARTED TODAY  ·  @stitchflowapp", font=get_font("SpaceGrotesk-Bold.ttf", 24, weight=700), fill=WHITE)
+    draw.text((btn_x + 36, btn_y + 24), "GET STARTED TODAY  ·  @atelierdeskapp", font=get_font("SpaceGrotesk-Bold.ttf", 24, weight=700), fill=WHITE)
     svg.add_rect(btn_x, btn_y, btn_w, btn_h, rx=20, ry=20, fill=HEX_IRIS)
-    svg.add_text("GET STARTED TODAY  ·  @stitchflowapp", btn_x + 36, btn_y + 24, font_size=24, font_weight="700", fill=HEX_WHITE)
+    svg.add_text("GET STARTED TODAY  ·  @atelierdeskapp", btn_x + 36, btn_y + 24, font_size=24, font_weight="700", fill=HEX_WHITE)
     
     draw_footer(canvas, svg, is_dark=True, left_text="The fashion management platform.")
-    save_dual(canvas, svg, "flyer-20-stitchflow-officially-live")
+    save_dual(canvas, svg, "flyer-20-atelierdesk-officially-live")
 
 
 def make_flyer_21():
@@ -1624,7 +1624,7 @@ def make_flyer_23():
         svg.add_text(title, MARGIN_X + 80, iy + 6, font_size=20, font_weight="700", fill=HEX_INK)
         svg.add_text(sub, MARGIN_X + 80, iy + 32, font_size=16, font_weight="500", fill=HEX_SLATE_LIGHT)
         
-    draw_footer(canvas, svg, is_dark=False, left_text="Discover StitchFlow.")
+    draw_footer(canvas, svg, is_dark=False, left_text="Discover AtelierDesk.")
     save_dual(canvas, svg, "flyer-23-meet-your-business-companion")
 
 
@@ -1672,7 +1672,7 @@ def make_flyer_24():
         svg.add_line(lx + 20, my + 14, lx + 34, my + 14, stroke=HEX_TERRACOTTA, stroke_width=3)
         svg.add_text(pt, lx + 44, my, font_size=17, font_weight="500", fill=HEX_SLATE_DARK)
         
-    # Right: StitchFlow Digital
+    # Right: AtelierDesk Digital
     rx = MARGIN_X + 16 + half_w + 16
     draw.rounded_rectangle([rx, card_y + 16, rx + half_w, card_y + card_h - 16], radius=18, fill=IRIS_DEEP)
     draw.text((rx + 24, card_y + 44), "THE STITCHFLOW WAY", font=get_font("SpaceGrotesk-Bold.ttf", 15, weight=700), fill=MINT)
@@ -1687,7 +1687,7 @@ def make_flyer_24():
         svg.add_check_disc(rx + 28, dy + 12, r=12, bg=HEX_MINT, check_color=HEX_INK)
         svg.add_text(pt, rx + 48, dy, font_size=17, font_weight="700", fill=HEX_WHITE)
         
-    draw_footer(canvas, svg, is_dark=True, left_text="It's time to discover StitchFlow.")
+    draw_footer(canvas, svg, is_dark=True, left_text="It's time to discover AtelierDesk.")
     save_dual(canvas, svg, "flyer-24-still-managing-everything-manually")
 
 
@@ -1764,7 +1764,7 @@ def make_flyer_25():
     svg.add_wrapped_text("When customers return, their measurements and style histories are ready in seconds. No awkward remeasuring.",
                          card_x + 36, card_y + 64, card_w - 72, font_size=24, font_weight="700", fill=HEX_INK, line_spacing=8)
     
-    draw_footer(canvas, svg, is_dark=False, left_text="Manage smarter with StitchFlow.")
+    draw_footer(canvas, svg, is_dark=False, left_text="Manage smarter with AtelierDesk.")
     save_dual(canvas, svg, "flyer-25-every-customer-matters")
 
 
@@ -1816,7 +1816,7 @@ def make_flyer_26():
         svg.add_text(f"{st}  ·  {title}", MARGIN_X + 76, sy + 18, font_size=17, font_weight="700", fill=hex_c)
         svg.add_text(desc, MARGIN_X + 76, sy + 50, font_size=17, font_weight="500", fill=HEX_SLATE_DARK)
         
-    draw_footer(canvas, svg, is_dark=True, left_text="Meet StitchFlow.")
+    draw_footer(canvas, svg, is_dark=True, left_text="Meet AtelierDesk.")
     save_dual(canvas, svg, "flyer-26-every-order-tells-a-story")
 
 
@@ -1953,7 +1953,7 @@ def make_flyer_29():
         svg.add_text(label, MARGIN_X + 58, cy + 16, font_size=18, font_weight="700", fill=HEX_INK)
         svg.add_text(desc, MARGIN_X + 58, cy + 42, font_size=16, font_weight="500", fill=HEX_SLATE_LIGHT)
         
-    draw_footer(canvas, svg, is_dark=False, left_text="Get to know StitchFlow.")
+    draw_footer(canvas, svg, is_dark=False, left_text="Get to know AtelierDesk.")
     save_dual(canvas, svg, "flyer-29-one-business-so-many-responsibilities")
 
 
@@ -1993,7 +1993,7 @@ def make_flyer_30():
     svg.add_wrapped_text("Meet a more organized approach to running your fashion business. Built from the ground up for tailoring studios.",
                          MARGIN_X + 36, bot_y + 64, CONTENT_W - 72, font_size=24, font_weight="700", fill=HEX_PAPER, line_spacing=8)
     
-    draw_footer(canvas, svg, is_dark=True, left_text="Explore StitchFlow.")
+    draw_footer(canvas, svg, is_dark=True, left_text="Explore AtelierDesk.")
     save_dual(canvas, svg, "flyer-30-reimagine-how-you-manage")
 
 
@@ -2250,7 +2250,7 @@ def make_flyer_35():
     svg.add_wrapped_text("Give your fashion business the structure it needs to grow. Manage 50 or 500 orders without breaking a sweat.",
                          MARGIN_X + 36, bot_y + 64, CONTENT_W - 72, font_size=24, font_weight="700", fill=HEX_INK, line_spacing=8)
     
-    draw_footer(canvas, svg, is_dark=False, left_text="Take a look at StitchFlow.")
+    draw_footer(canvas, svg, is_dark=False, left_text="Take a look at AtelierDesk.")
     save_dual(canvas, svg, "flyer-35-ready-for-the-next-level")
 
 
@@ -2306,7 +2306,7 @@ def make_flyer_36():
     svg.add_wrapped_text("Discover a platform designed around the everyday needs of fashion businesses.",
                          MARGIN_X, bot_y, CONTENT_W, font_size=26, font_weight="700", fill=HEX_PAPER, line_spacing=8)
     
-    draw_footer(canvas, svg, is_dark=True, left_text="Explore StitchFlow today.")
+    draw_footer(canvas, svg, is_dark=True, left_text="Explore AtelierDesk today.")
     save_dual(canvas, svg, "flyer-36-what-better-management-looks-like")
 
 
@@ -2361,7 +2361,7 @@ def make_flyer_37():
     draw.text((MARGIN_X, bot_y), "Your fashion business deserves a more organized way to work.", font=get_font("SpaceGrotesk-Bold.ttf", 26, weight=700), fill=INK)
     svg.add_text("Your fashion business deserves a more organized way to work.", MARGIN_X, bot_y, font_size=26, font_weight="700", fill=HEX_INK)
     
-    draw_footer(canvas, svg, is_dark=False, left_text="Discover StitchFlow.")
+    draw_footer(canvas, svg, is_dark=False, left_text="Discover AtelierDesk.")
     save_dual(canvas, svg, "flyer-37-solo-designer-or-growing-team")
 
 
@@ -2412,12 +2412,12 @@ def make_flyer_38():
         svg.add_text(title, MARGIN_X + 48, ty + 18, font_size=18, font_weight="700", fill=HEX_MINT)
         svg.add_text(desc, MARGIN_X + 48, ty + 48, font_size=17, font_weight="500", fill=HEX_SLATE_DARK)
         
-    draw_footer(canvas, svg, is_dark=True, left_text="Meet StitchFlow.")
+    draw_footer(canvas, svg, is_dark=True, left_text="Meet AtelierDesk.")
     save_dual(canvas, svg, "flyer-38-future-of-fashion-management")
 
 
 def make_flyer_39():
-    # Flyer 39: Have you discovered StitchFlow yet? (Light Mode)
+    # Flyer 39: Have you discovered AtelierDesk yet? (Light Mode)
     canvas = Image.new("RGBA", (WIDTH, HEIGHT), PAPER)
     svg = SVGBuilder(WIDTH, HEIGHT, HEX_PAPER)
     draw_header(canvas, svg, is_dark=False, pill_text="DISCOVER STITCHFLOW")
@@ -2426,12 +2426,12 @@ def make_flyer_39():
     top_y = 190
     draw.text((MARGIN_X, top_y), "Have you", font=get_font("SpaceGrotesk-Bold.ttf", 74, weight=700), fill=INK)
     draw.text((MARGIN_X + 340, top_y - 6), "discovered", font=get_font("InstrumentSerif-Italic.ttf", 98), fill=IRIS)
-    draw.text((MARGIN_X, top_y + 88), "StitchFlow yet?", font=get_font("SpaceGrotesk-Bold.ttf", 74, weight=700), fill=INK)
+    draw.text((MARGIN_X, top_y + 88), "AtelierDesk yet?", font=get_font("SpaceGrotesk-Bold.ttf", 74, weight=700), fill=INK)
     draw.rounded_rectangle([MARGIN_X, top_y + 196, MARGIN_X + 90, top_y + 202], radius=3, fill=TERRACOTTA)
     
     svg.add_text("Have you", MARGIN_X, top_y, font_size=74, font_weight="700", fill=HEX_INK)
     svg.add_text("discovered", MARGIN_X + 340, top_y - 6, font_family="'Instrument Serif', serif", font_size=98, font_style="italic", fill=HEX_IRIS)
-    svg.add_text("StitchFlow yet?", MARGIN_X, top_y + 88, font_size=74, font_weight="700", fill=HEX_INK)
+    svg.add_text("AtelierDesk yet?", MARGIN_X, top_y + 88, font_size=74, font_weight="700", fill=HEX_INK)
     svg.add_rect(MARGIN_X, top_y + 196, 90, 6, rx=3, ry=3, fill=HEX_TERRACOTTA)
     
     sub_y = top_y + 226
@@ -2448,12 +2448,12 @@ def make_flyer_39():
     
     # CTA pill inside
     draw.rounded_rectangle([MARGIN_X + 44, card_y + card_h - 100, MARGIN_X + CONTENT_W - 44, card_y + card_h - 30], radius=20, fill=IRIS)
-    draw.text((MARGIN_X + 80, card_y + card_h - 76), "EXPLORE THE PLATFORM  ·  @stitchflowapp", font=get_font("SpaceGrotesk-Bold.ttf", 22, weight=700), fill=WHITE)
+    draw.text((MARGIN_X + 80, card_y + card_h - 76), "EXPLORE THE PLATFORM  ·  @atelierdeskapp", font=get_font("SpaceGrotesk-Bold.ttf", 22, weight=700), fill=WHITE)
     svg.add_rect(MARGIN_X + 44, card_y + card_h - 100, CONTENT_W - 88, 70, rx=20, ry=20, fill=HEX_IRIS)
-    svg.add_text("EXPLORE THE PLATFORM  ·  @stitchflowapp", MARGIN_X + 80, card_y + card_h - 76, font_size=22, font_weight="700", fill=HEX_WHITE)
+    svg.add_text("EXPLORE THE PLATFORM  ·  @atelierdeskapp", MARGIN_X + 80, card_y + card_h - 76, font_size=22, font_weight="700", fill=HEX_WHITE)
     
     draw_footer(canvas, svg, is_dark=False, left_text="Explore the platform.")
-    save_dual(canvas, svg, "flyer-39-have-you-discovered-stitchflow")
+    save_dual(canvas, svg, "flyer-39-have-you-discovered-atelierdesk")
 
 
 def make_flyer_40():
@@ -2495,9 +2495,9 @@ def make_flyer_40():
     svg.add_text("THE PLATFORM FOR FASHION STUDIOS", MARGIN_X + 44, card_y + 40, font_size=17, font_weight="700", fill=HEX_TERRACOTTA)
     svg.add_text("BRING MORE ORGANIZATION TO YOUR WORK.", MARGIN_X + 44, card_y + 78, font_size=36, font_weight="700", fill=HEX_INK)
     
-    draw_wrapped_text(draw, "Stop letting scattered messages, paper notes, and unconfirmed payments slow down your fashion journey. StitchFlow gives your talent the structure it deserves.",
+    draw_wrapped_text(draw, "Stop letting scattered messages, paper notes, and unconfirmed payments slow down your fashion journey. AtelierDesk gives your talent the structure it deserves.",
                       get_font("SpaceGrotesk-Bold.ttf", 23, weight=700), INK, MARGIN_X + 44, card_y + 144, max_width=CONTENT_W - 88, line_spacing=8)
-    svg.add_wrapped_text("Stop letting scattered messages, paper notes, and unconfirmed payments slow down your fashion journey. StitchFlow gives your talent the structure it deserves.",
+    svg.add_wrapped_text("Stop letting scattered messages, paper notes, and unconfirmed payments slow down your fashion journey. AtelierDesk gives your talent the structure it deserves.",
                          MARGIN_X + 44, card_y + 144, CONTENT_W - 88, font_size=23, font_weight="700", fill=HEX_INK, line_spacing=8)
     
     pillars = [
@@ -2518,16 +2518,16 @@ def make_flyer_40():
     btn_x = MARGIN_X + 44
     btn_y = card_y + card_h - 110
     draw.rounded_rectangle([btn_x, btn_y, btn_x + btn_w, btn_y + btn_h], radius=20, fill=IRIS)
-    draw.text((btn_x + 64, btn_y + 24), "GET STARTED TODAY  ·  @stitchflowapp", font=get_font("SpaceGrotesk-Bold.ttf", 25, weight=700), fill=WHITE)
+    draw.text((btn_x + 64, btn_y + 24), "GET STARTED TODAY  ·  @atelierdeskapp", font=get_font("SpaceGrotesk-Bold.ttf", 25, weight=700), fill=WHITE)
     svg.add_rect(btn_x, btn_y, btn_w, btn_h, rx=20, ry=20, fill=HEX_IRIS)
-    svg.add_text("GET STARTED TODAY  ·  @stitchflowapp", btn_x + 64, btn_y + 24, font_size=25, font_weight="700", fill=HEX_WHITE)
+    svg.add_text("GET STARTED TODAY  ·  @atelierdeskapp", btn_x + 64, btn_y + 24, font_size=25, font_weight="700", fill=HEX_WHITE)
     
-    draw_footer(canvas, svg, is_dark=True, left_text="Link in bio · @stitchflowapp")
+    draw_footer(canvas, svg, is_dark=True, left_text="Link in bio · @atelierdeskapp")
     save_dual(canvas, svg, "flyer-40-your-business-your-next-chapter")
 
 
 def main():
-    print("=== Generating All 40 StitchFlow Campaign Flyers (PNG + SVG for CorelDraw) ===")
+    print("=== Generating All 40 AtelierDesk Campaign Flyers (PNG + SVG for CorelDraw) ===")
     make_flyer_01()
     make_flyer_02()
     make_flyer_03()

@@ -77,7 +77,7 @@ export default function SettingsScreen() {
           />
           <ListRow
             icon="information-circle-outline"
-            label="About StitchFlow"
+            label="About AtelierDesk"
             iconBg={Brand.paper}
             iconColor={Brand.slate}
             last

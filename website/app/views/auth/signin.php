@@ -5,7 +5,7 @@
       <div class="w-[34px] h-[34px] rounded-[10px] bg-gradient-to-br from-iris to-iris-dark flex items-center justify-center">
         <svg viewBox="0 0 48 48" width="20" height="20" fill="none"><line x1="11" y1="37" x2="37" y2="11" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="2 6"></line><circle cx="37" cy="11" r="3.6" fill="#fff"></circle><circle cx="11" cy="37" r="2.8" fill="#fff"></circle></svg>
       </div>
-      <span class="font-grotesk font-semibold text-lg">StitchFlow</span>
+      <span class="font-grotesk font-semibold text-lg">AtelierDesk</span>
     </a>
     
     <div>
@@ -24,7 +24,7 @@
       
       <form action="/auth/signin" method="POST">
         <label class="font-grotesk text-xs text-slate">Email</label>
-        <input type="email" name="email" placeholder="stitchflow@hwebtechnologies.com" class="w-full bg-white border border-paper-dark rounded-[10px] px-[15px] py-[13px] text-sm mt-1.5 mb-4 text-ink outline-none focus:border-iris focus:ring-1 focus:ring-iris transition-shadow">
+        <input type="email" name="email" placeholder="atelierdesk@hwebtechnologies.com" class="w-full bg-white border border-paper-dark rounded-[10px] px-[15px] py-[13px] text-sm mt-1.5 mb-4 text-ink outline-none focus:border-iris focus:ring-1 focus:ring-iris transition-shadow">
         
         <label class="font-grotesk text-xs text-slate">Password</label>
         <div class="relative mt-1.5 mb-2">
@@ -49,7 +49,7 @@
         Continue with Google
       </button>
       
-      <p class="text-center text-[13px] text-slate mt-6">New to StitchFlow? <a href="/auth/signup" class="text-iris hover:underline">Start free trial</a></p>
+      <p class="text-center text-[13px] text-slate mt-6">New to AtelierDesk? <a href="/auth/signup" class="text-iris hover:underline">Start free trial</a></p>
     </div>
   </div>
 </div>
