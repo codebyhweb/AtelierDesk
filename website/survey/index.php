@@ -415,7 +415,7 @@
 
     <!-- Footer -->
     <footer class="border-t border-paper-dark/60 py-6 text-center text-xs text-slate font-sans">
-        © 2026 AtelierDesk & H-Web Technologies Limited. All Rights Reserved.
+        © 2026 AtelierDesk & . All Rights Reserved.
     </footer>
 
     <script>

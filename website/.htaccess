@@ -1,4 +1,4 @@
-# HWeb Framework - Secure Gateway
+# NexaPHP - Secure Gateway
 
 Options -Indexes
 RewriteEngine On
@@ -23,7 +23,7 @@ RewriteRule ^admin/(.*)$ /manage/$1 [R=302,L]
 # 4. Handle /app portal routes directly to index.php (prevents directory conflict)
 RewriteRule ^app(/.*)?$ index.php [QSA,L]
 
-# 5. Allow direct access to existing files (assets, favicon, hweb.php, etc.)
+# 5. Allow direct access to existing files (assets, favicon, deploy.php, etc.)
 RewriteCond %{REQUEST_FILENAME} -f
 RewriteRule ^ - [L]
 

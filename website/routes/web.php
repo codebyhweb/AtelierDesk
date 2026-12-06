@@ -234,10 +234,10 @@ $router->group(['prefix' => '/app', 'middleware' => $appAuthMiddleware], functio
 
 // Legacy / Convenience Redirects: /admin -> /manage/login
 $router->get('/admin', function() {
-    redirect(env('APP_URL', 'https://atelierdesk.hwebtechnologies.com') . '/manage/login');
+    redirect(env('APP_URL', 'https://atelierdesk.example') . '/manage/login');
 });
 $router->get('/admin/login', function() {
-    redirect(env('APP_URL', 'https://atelierdesk.hwebtechnologies.com') . '/manage/login');
+    redirect(env('APP_URL', 'https://atelierdesk.example') . '/manage/login');
 });
 $router->get('/admin/dashboard', function() {
     redirect('/manage/dashboard');

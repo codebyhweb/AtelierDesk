@@ -93,7 +93,7 @@ def main() -> None:
         if index < len(rows) - 1:
             draw.line((876, top + 68, 1086, top + 68), fill=LINE, width=1)
 
-    draw.text((812, 508), "atelierdesk.hwebtechnologies.com", font=load_font(13), fill=IRIS_DARK)
+    draw.text((812, 508), "atelierdesk.example", font=load_font(13), fill=IRIS_DARK)
 
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     image.save(OUTPUT_PATH, format="PNG", optimize=True)

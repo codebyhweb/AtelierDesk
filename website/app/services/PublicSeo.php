@@ -201,12 +201,12 @@ final class PublicSeo
 
     public static function baseUrl(): string
     {
-        $baseUrl = rtrim((string)env('APP_URL', 'https://atelierdesk.hwebtechnologies.com'), '/');
+        $baseUrl = rtrim((string)env('APP_URL', 'https://atelierdesk.example'), '/');
         $scheme = parse_url($baseUrl, PHP_URL_SCHEME);
         $host = parse_url($baseUrl, PHP_URL_HOST);
 
         if (!in_array($scheme, ['http', 'https'], true) || !$host) {
-            return 'https://atelierdesk.hwebtechnologies.com';
+            return 'https://atelierdesk.example';
         }
 
         return $baseUrl;

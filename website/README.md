@@ -103,13 +103,13 @@ Ensure your system meets the following requirements:
    ```bash
    php nexa serve
    ```
-   Access the application at `http://localhost:7272` (production: `https://atelierdesk.hwebtechnologies.com`).
+   Access the application at `http://localhost:7272` (production: `https://atelierdesk.example`).
 
 ---
 
 ## cPanel Sync Security
 
-The H-Web Sync bridge reads credentials from server-only environment settings. Configure `HWEB_SYNC_TOKEN` with a unique random value of at least 32 characters on cPanel, then use the same value in the local sync client. Do not commit or sync either credential.
+The  Sync bridge reads credentials from server-only environment settings. Configure `HWEB_SYNC_TOKEN` with a unique random value of at least 32 characters on cPanel, then use the same value in the local sync client. Do not commit or sync either credential.
 
 The sync token is limited to file synchronization. Configure a separate `HWEB_ADMIN_TOKEN` only when administrative bridge actions are required. Shell execution is disabled by default; leave `HWEB_SYNC_ALLOW_SHELL` unset or set to `false` unless there is a specific operational need.
 
@@ -160,5 +160,5 @@ AtelierDesk/
 
 ## 📄 License & Copyright
 
-© 2026 **H-Web Technologies Limited**. All Rights Reserved.  
+© 2026 ****. All Rights Reserved.  
 Built with **NexaPHP** — *Build faster. Scale smarter.*

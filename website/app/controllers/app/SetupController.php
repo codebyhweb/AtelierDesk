@@ -50,7 +50,7 @@ class SetupController extends AppBaseController
                 'name' => $user->first_name,
                 'business_name' => $body['name'] ?? $studio['name']
             ]);
-            mailer()->sendBranded($user->email, 'Welcome to AtelierDesk 🎉', 'Welcome aboard 🎉', $welcomeContent, 'Go to Dashboard', env('APP_URL', 'https://atelierdesk.hwebtechnologies.com') . '/app/dashboard');
+            mailer()->sendBranded($user->email, 'Welcome to AtelierDesk 🎉', 'Welcome aboard 🎉', $welcomeContent, 'Go to Dashboard', env('APP_URL', 'https://atelierdesk.example') . '/app/dashboard');
             
             session()->setFlash('success', 'Business setup completed successfully!');
             return redirect('/app/dashboard');

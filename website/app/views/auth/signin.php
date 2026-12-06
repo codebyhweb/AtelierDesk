@@ -24,7 +24,7 @@
       
       <form action="/auth/signin" method="POST">
         <label class="font-grotesk text-xs text-slate">Email</label>
-        <input type="email" name="email" placeholder="atelierdesk@hwebtechnologies.com" class="w-full bg-white border border-paper-dark rounded-[10px] px-[15px] py-[13px] text-sm mt-1.5 mb-4 text-ink outline-none focus:border-iris focus:ring-1 focus:ring-iris transition-shadow">
+        <input type="email" name="email" placeholder="hello@atelierdesk.example" class="w-full bg-white border border-paper-dark rounded-[10px] px-[15px] py-[13px] text-sm mt-1.5 mb-4 text-ink outline-none focus:border-iris focus:ring-1 focus:ring-iris transition-shadow">
         
         <label class="font-grotesk text-xs text-slate">Password</label>
         <div class="relative mt-1.5 mb-2">

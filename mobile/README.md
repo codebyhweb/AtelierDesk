@@ -46,7 +46,7 @@ base URL is resolved in [`constants/config.ts`](constants/config.ts):
 2. `app.json` → `expo.extra.apiUrl`
 3. Dev host auto-derived from Expo (`hostUri`) with the PHP port `7272` — so a
    physical device / emulator reaches your dev machine automatically
-4. Fallback: `https://atelierdesk.hwebtechnologies.com`
+4. Fallback: `https://atelierdesk.example`
 
 Use the typed client in [`lib/api.ts`](lib/api.ts) for all requests:
 

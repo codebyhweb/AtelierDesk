@@ -27,6 +27,6 @@
     <p>Furthermore, most web browsers allow you to control cookies through their settings preferences. You can configure your browser to refuse all cookies or to indicate when a cookie is being sent. However, please be aware that if you disable strictly necessary cookies, some functional aspects of the AtelierDesk platform (such as logging in or maintaining a session) will be rendered inoperable.</p>
 
     <h2 class="font-serif text-2xl mt-8 mb-4">5. Contact Information</h2>
-    <p>If you have any questions or require further clarification regarding our use of cookies or other tracking technologies, please contact us at <strong>atelierdesk@hwebtechnologies.com</strong>.</p>
+    <p>If you have any questions or require further clarification regarding our use of cookies or other tracking technologies, please contact us at <strong>hello@atelierdesk.example</strong>.</p>
   </article>
 </main>

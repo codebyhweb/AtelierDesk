@@ -17,7 +17,7 @@
       <span class="w-2.5 h-2.5 rounded-full bg-[#C0503F]"></span>
       <span class="w-2.5 h-2.5 rounded-full bg-[#C99A3F]"></span>
       <span class="w-2.5 h-2.5 rounded-full bg-[#3F8C74]"></span>
-      <span class="ml-2.5 font-grotesk text-[11px] text-paper/50">atelierdesk.hwebtechnologies.com</span>
+      <span class="ml-2.5 font-grotesk text-[11px] text-paper/50">atelierdesk.example</span>
     </div>
     <div class="p-5 bg-paper">
       <div class="font-grotesk font-semibold text-[15px] mb-3.5">Good morning, Amara ☀️</div>

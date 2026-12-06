@@ -52,6 +52,6 @@
     <p>We reserve the right to modify this Privacy Policy at any time. We will notify you of any material changes by posting the new policy on this page and updating the "Effective Date." Continued use of the Service after such modifications constitutes your acknowledgment of the modified policy.</p>
 
     <h2 class="font-serif text-2xl mt-8 mb-4">7. Contact Us</h2>
-    <p>If you have any questions about this Privacy Policy or our data practices, please contact our Data Protection Officer at <strong>atelierdesk@hwebtechnologies.com</strong> or at our physical address: 14 Fashion Avenue, Surulere, Lagos, Nigeria.</p>
+    <p>If you have any questions about this Privacy Policy or our data practices, please contact our Data Protection Officer at <strong>hello@atelierdesk.example</strong> or at our physical address: 14 Fashion Avenue, Surulere, Lagos, Nigeria.</p>
   </article>
 </main>

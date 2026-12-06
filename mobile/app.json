@@ -8,7 +8,7 @@
     "scheme": "atelierdesk",
     "userInterfaceStyle": "automatic",
     "extra": {
-      "apiUrl": "https://atelierdesk.hwebtechnologies.com"
+      "apiUrl": "https://atelierdesk.example"
     },
     "ios": {
       "supportsTablet": true

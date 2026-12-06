@@ -113,7 +113,7 @@ class NotificationService
         if ($to === '') {
             return;
         }
-        $appUrl = env('APP_URL', 'https://atelierdesk.hwebtechnologies.com');
+        $appUrl = env('APP_URL', 'https://atelierdesk.example');
         $content = \core\EmailTemplate::loadView('notification', [
             'event_label' => self::EVENTS[$event]['label'] ?? ucfirst(str_replace('_', ' ', $event)),
             'title' => $title,

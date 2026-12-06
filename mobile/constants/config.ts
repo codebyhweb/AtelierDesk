@@ -27,7 +27,7 @@ function resolveDevHost(): string | null {
  *   1. `EXPO_PUBLIC_API_URL` env var (inlined at build time)
  *   2. `app.json` → `expo.extra.apiUrl`
  *   3. Dev host derived from Expo (works on device/emulator)
- *   4. Fallback: `https://atelierdesk.hwebtechnologies.com`
+ *   4. Fallback: `https://atelierdesk.example`
  */
 function resolveApiUrl(): string {
   const fromEnv = process.env.EXPO_PUBLIC_API_URL;
@@ -39,7 +39,7 @@ function resolveApiUrl(): string {
   const host = resolveDevHost();
   if (host) return `http://${host}:${DEFAULT_API_PORT}`;
 
-  return 'https://atelierdesk.hwebtechnologies.com';
+  return 'https://atelierdesk.example';
 }
 
 export const API_BASE_URL = resolveApiUrl();
